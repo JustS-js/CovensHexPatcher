@@ -1,30 +1,30 @@
 {
 	"schemaVersion": 1,
-	"id": "enchanted-patcher",
+	"id": "justsmp-patcher",
 	"version": "${version}",
-	"name": "EnchantedWitchcraftPatcher",
-	"description": "Small Patches for \"Enchanted: Witchcraft\" mod.",
+	"name": "JustSMPPatcher",
+	"description": "Small Patches for JUSTSMP modpack.",
 	"authors": [
 		"Just_S"
 	],
 	"contact": {
-		"sources": "https://github.com/JustS-js/EnchantedWitchcraftPatcher"
+		"sources": "https://github.com/JustS-js/JustSMPPatcher"
 	},
 	"license": "CC0-1.0",
-	"icon": "assets/enchanted-patcher/icon.png",
+	"icon": "assets/justsmp-patcher/icon.png",
 	"environment": "*",
 	"entrypoints": {
 		"main": [
-			"fun.justs.EnchantedWitchcraftPatcher"
+			"fun.justs.JustSMPPatcher"
 		],
 		"client": [
-			"fun.justs.client.EnchantedWitchcraftPatcherClient"
+			"fun.justs.client.JustSMPPatcherClient"
 		]
 	},
 	"mixins": [
-		"enchanted-patcher.mixins.json",
+		"justsmp-patcher.mixins.json",
 		{
-			"config": "enchanted-patcher.client.mixins.json",
+			"config": "justsmp-patcher.client.mixins.json",
 			"environment": "client"
 		}
 	],
