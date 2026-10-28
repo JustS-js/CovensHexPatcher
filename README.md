@@ -1,8 +1,8 @@
 # EnchantedWitchcraftPatcher
 
-## Setup
+## What is Patched?
 
-For setup instructions, please see the [Fabric Documentation page](https://docs.fabricmc.net/develop/getting-started/creating-a-project#setting-up) related to the IDE that you are using.
+1. Middle-Click with a mouse throws a null on Fabric due to `Supplier<? extends ItemLike> seedItem` being null. `CropBlockAgeFiveMixin` fixes that by actively checking for null and replacing value from ResourceLocations.
 
 ## License
 

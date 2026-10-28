@@ -3,7 +3,7 @@
 	"package": "fun.justs.mixin",
 	"compatibilityLevel": "JAVA_21",
 	"mixins": [
-		"ExampleMixin"
+      "CropBlockAgeFiveMixin"
 	],
 	"injectors": {
 		"defaultRequire": 1
