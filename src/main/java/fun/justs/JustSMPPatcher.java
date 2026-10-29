@@ -2,6 +2,10 @@ package fun.justs;
 
 import net.fabricmc.api.ModInitializer;
 
+import net.fabricmc.fabric.api.resource.ResourceManagerHelper;
+import net.fabricmc.fabric.api.resource.ResourcePackActivationType;
+import net.fabricmc.loader.api.FabricLoader;
+import net.minecraft.network.chat.Component;
 import net.minecraft.resources.ResourceLocation;
 
 import org.slf4j.Logger;
@@ -13,6 +17,11 @@ public class JustSMPPatcher implements ModInitializer {
 
 	@Override
 	public void onInitialize() {
+		FabricLoader.getInstance().getModContainer(MOD_ID).ifPresent(mod ->
+				ResourceManagerHelper.registerBuiltinResourcePack(
+						ResourceLocation.fromNamespaceAndPath(MOD_ID, "overrides"), mod,
+						Component.translatable("pack.justsmp-patcher.overrides"),
+						ResourcePackActivationType.ALWAYS_ENABLED));
 		LOGGER.info("JUSTSMP patched and ready!");
 	}
 }

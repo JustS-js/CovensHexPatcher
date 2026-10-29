@@ -1,8 +1,8 @@
-# EnchantedWitchcraftPatcher
+# JustSMPPatcher
 
 ## What is Patched?
 
-1. Middle-Click with a mouse throws a null on Fabric due to `Supplier<? extends ItemLike> seedItem` being null. `CropBlockAgeFiveMixin` fixes that by actively checking for null and replacing value from ResourceLocations.
+Check latest release for more info
 
 ## License
 
