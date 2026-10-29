@@ -1,0 +1,24 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:red_dye"
+    },
+    "title": {
+      "translate": "advancements.partytrick.sheep_easter_egg.title",
+      "fallback": "Evoker Cosplay"
+    },
+    "description": {
+      "translate": "advancements.partytrick.sheep_easter_egg.description",
+      "fallback": "Dye a blue sheep red using Painter's Ploy"
+    },
+    "frame": "task",
+    "announce_to_chat": true,
+    "hidden": true
+  },
+  "parent": "trickster:cast_spell",
+  "criteria": {
+    "sheep": {
+      "trigger": "partytrick:sheep_easter_egg"
+    }
+  }
+}

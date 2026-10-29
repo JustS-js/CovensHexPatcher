@@ -1,0 +1,24 @@
+{
+  "display": {
+    "icon": {
+      "id": "partytrick:pepernoot"
+    },
+    "title": {
+      "translate": "advancements.partytrick.create_pepernoot.title",
+      "fallback": "Kaulo Lekker"
+    },
+    "description": {
+      "translate": "advancements.partytrick.create_pepernoot.description",
+      "fallback": "Gebruik een tovertruc om een pepernoot te maken"
+    },
+    "frame": "goal",
+    "announce_to_chat": true,
+    "hidden": true
+  },
+  "parent": "trickster:cast_spell",
+  "criteria": {
+    "sheep": {
+      "trigger": "partytrick:create_pepernoot"
+    }
+  }
+}
