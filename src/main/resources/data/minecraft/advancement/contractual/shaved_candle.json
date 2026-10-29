@@ -1,0 +1,29 @@
+{
+  "parent": "minecraft:contractual/make_a_contract",
+  "criteria": {
+    "shaved_a_candle": {
+      "trigger": "minecraft:contractual/shave_candle"
+    }
+  },
+  "display": {
+    "background": "minecraft:textures/gui/advancements/backgrounds/adventure.png",
+    "description": {
+      "translate": "advancements.contractual.shaved_candle.description",
+      "fallback": "Shave a candle for wax"
+    },
+    "icon": {
+      "count": 1,
+      "id": "contractual:red_wax_shavings"
+    },
+    "title": {
+      "translate": "advancements.contractual.shaved_candle.title",
+      "fallback": "Close Shave!"
+    }
+  },
+  "requirements": [
+    [
+      "shaved_a_candle"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

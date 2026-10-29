@@ -1,0 +1,34 @@
+{
+  "parent": "minecraft:contractual/make_a_contract",
+  "criteria": {
+    "broke_a_life_contract": {
+      "trigger": "minecraft:contractual/break_life_contract"
+    }
+  },
+  "display": {
+    "background": "minecraft:textures/gui/advancements/backgrounds/adventure.png",
+    "description": {
+      "translate": "advancements.contractual.broke_life_contract.description",
+      "fallback": "Die while life linked"
+    },
+    "icon": {
+      "components": {
+        "minecraft:potion_contents": {
+          "potion": "minecraft:harming"
+        }
+      },
+      "count": 1,
+      "id": "minecraft:splash_potion"
+    },
+    "title": {
+      "translate": "advancements.contractual.broke_life_contract.title",
+      "fallback": "Inferno Calls..."
+    }
+  },
+  "requirements": [
+    [
+      "broke_a_life_contract"
+    ]
+  ],
+  "sends_telemetry_event": true
+}
