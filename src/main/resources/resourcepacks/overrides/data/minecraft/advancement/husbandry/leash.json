@@ -1,0 +1,24 @@
+{
+  "display": {
+    "icon": {
+      "id": "trickster:collar"
+    },
+    "title": {
+      "translate": "advancements.trickster.leash.title",
+      "fallback": "Best Pet Forever"
+    },
+    "description": {
+      "translate": "advancements.trickster.leash.description",
+      "fallback": "Successfully tame or be a submissive player"
+    },
+    "frame": "goal",
+    "announce_to_chat": true,
+    "hidden": true
+  },
+  "parent": "minecraft:husbandry/tame_an_animal",
+  "criteria": {
+    "tame": {
+      "trigger": "trickster:collar_tame"
+    }
+  }
+}
