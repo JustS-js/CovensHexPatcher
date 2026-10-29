@@ -1,0 +1,33 @@
+{
+  "display": {
+    "title": {
+      "translate": "advancement.scriptor.tome",
+      "color": "white"
+    },
+    "description": {
+      "translate": "advancement.scriptor.tome_desc",
+      "fallback": "Uncover an ancient tome."
+    },
+    "icon": {
+      "id": "minecraft:book"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false,
+    "background": "minecraft:textures/gui/advancements/backgrounds/stone.png"
+  },
+  "criteria": {
+    "collect": {
+      "conditions": {
+        "player": []
+      },
+      "trigger": "scriptor:tome_collect"
+    }
+  },
+  "rewards": {
+    "loot": [
+      "scriptor:patchouli_book"
+    ]
+  }
+}
