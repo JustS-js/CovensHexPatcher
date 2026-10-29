@@ -1,0 +1,25 @@
+{
+  "display": {
+    "icon": {
+      "id": "trickster:amethyst_knot"
+    },
+    "title": {
+      "translate": "advancements.trickster.create_knot.title",
+      "fallback": "Spell Battery"
+    },
+    "description": {
+      "translate": "advancements.trickster.create_knot.description",
+      "fallback": "Create a Knot"
+    },
+    "frame": "task",
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "parent": "trickster:cast_spell",
+  "criteria": {
+    "create_knot": {
+      "trigger": "trickster:create_knot",
+      "conditions": {}
+    }
+  }
+}

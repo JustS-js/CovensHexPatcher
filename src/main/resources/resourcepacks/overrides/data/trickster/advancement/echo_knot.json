@@ -1,0 +1,43 @@
+{
+  "display": {
+    "icon": {
+      "id": "trickster:echo_knot"
+    },
+    "title": {
+      "translate": "advancements.trickster.echo_knot.title",
+      "fallback": "Interdimensional Intentionality"
+    },
+    "description": {
+      "translate": "advancements.trickster.echo_knot.description",
+      "fallback": "Acquire a pair of Echo Knots in pristine condition"
+    },
+    "frame": "goal",
+    "announce_to_chat": true,
+    "hidden": true
+  },
+  "parent": "trickster:create_knot",
+  "criteria": {
+    "create_knot": {
+      "trigger": "trickster:create_knot",
+      "conditions": {
+        "item": "trickster:echo_knot"
+      }
+    },
+    "pickup": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "trickster:echo_knot"
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "create_knot",
+      "pickup"
+    ]
+  ]
+}

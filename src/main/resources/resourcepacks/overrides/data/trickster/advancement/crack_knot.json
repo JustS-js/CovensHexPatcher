@@ -1,0 +1,24 @@
+{
+  "display": {
+    "icon": {
+      "id": "trickster:cracked_diamond_knot"
+    },
+    "title": {
+      "translate": "advancements.trickster.crack_knot.title",
+      "fallback": "What a Waste!"
+    },
+    "description": {
+      "translate": "advancements.trickster.crack_knot.description",
+      "fallback": "Intentionally crack a perfectly good Knot"
+    },
+    "frame": "task",
+    "announce_to_chat": true
+  },
+  "parent": "trickster:find_cracked_knot",
+  "criteria": {
+    "crack_knot": {
+      "trigger": "trickster:crack_knot",
+      "conditions": {}
+    }
+  }
+}

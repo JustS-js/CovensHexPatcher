@@ -1,0 +1,24 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:glass_bottle"
+    },
+    "title": {
+      "translate": "advancements.trickster.drink_mana.title",
+      "fallback": "Why'd You Do That?"
+    },
+    "description": {
+      "translate": "advancements.trickster.drink_mana.description",
+      "fallback": "Drink Esoteric Mana"
+    },
+    "frame": "task",
+    "announce_to_chat": true,
+    "hidden": true
+  },
+  "parent": "trickster:brew_mana",
+  "criteria": {
+    "drink_mana": {
+      "trigger": "trickster:drink_mana"
+    }
+  }
+}

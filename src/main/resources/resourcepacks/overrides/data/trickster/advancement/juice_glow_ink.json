@@ -1,0 +1,27 @@
+{
+  "display": {
+    "icon": {
+      "id": "trickster:luminous_bottle"
+    },
+    "title": {
+      "translate": "advancements.trickster.juice_glow_ink.title",
+      "fallback": "Light in a Bottle"
+    },
+    "description": {
+      "translate": "advancements.trickster.juice_glow_ink.description",
+      "fallback": "Juice Glow Ink for a more effective alternative"
+    },
+    "frame": "task",
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "parent": "trickster:root",
+  "criteria": {
+    "juice_glow_ink": {
+      "trigger": "trickster:brew_item",
+      "conditions": {
+        "item": "trickster:luminous_bottle"
+      }
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "display": {
+    "icon": {
+      "id": "trickster:guidebook"
+    },
+    "title": {
+      "translate": "advancements.trickster.root.title",
+      "fallback": "Let the Show Begin!"
+    },
+    "description": {
+      "translate": "advancements.trickster.root.description",
+      "fallback": "...Once you're done studying"
+    },
+    "background": "minecraft:textures/block/black_wool.png",
+    "frame": "task",
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "tick": {
+      "trigger": "minecraft:tick"
+    }
+  },
+  "rewards": {
+    "loot": [
+      "trickster:grant_guidebook"
+    ]
+  }
+}

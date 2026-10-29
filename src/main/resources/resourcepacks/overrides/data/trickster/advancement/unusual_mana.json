@@ -1,0 +1,24 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:dragon_breath"
+    },
+    "title": {
+      "translate": "advancements.trickster.unusual_mana.title",
+      "fallback": "Internal Inconsistency"
+    },
+    "description": {
+      "translate": "advancements.trickster.unusual_mana.description",
+      "fallback": "Discover non-Traditional mana"
+    },
+    "frame": "goal",
+    "announce_to_chat": true,
+    "hidden": true
+  },
+  "parent": "trickster:create_knot",
+  "criteria": {
+    "unusual_mana": {
+      "trigger": "trickster:unusual_mana"
+    }
+  }
+}

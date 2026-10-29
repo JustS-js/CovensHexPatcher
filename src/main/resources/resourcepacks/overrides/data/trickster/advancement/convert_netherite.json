@@ -1,0 +1,28 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:netherite_block"
+    },
+    "title": {
+      "translate": "advancements.trickster.convert_netherite.title",
+      "fallback": "Crypto Scam"
+    },
+    "description": {
+      "translate": "advancements.trickster.convert_netherite.description",
+      "fallback": "Create Ancient Debris from nothing but a humble Block of Netherite"
+    },
+    "frame": "challenge",
+    "announce_to_chat": true,
+    "hidden": true
+  },
+  "parent": "trickster:cast_spell",
+  "criteria": {
+    "block_conversion": {
+      "trigger": "trickster:block_conversion",
+      "conditions": {
+        "input": "minecraft:netherite_block",
+        "output": "minecraft:ancient_debris"
+      }
+    }
+  }
+}

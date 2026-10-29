@@ -1,0 +1,24 @@
+{
+  "display": {
+    "icon": {
+      "id": "trickster:spell_resonator"
+    },
+    "title": {
+      "translate": "advancements.trickster.trigger_spell_resonator.title",
+      "fallback": "Resonance Cascade"
+    },
+    "description": {
+      "translate": "advancements.trickster.trigger_spell_resonator.description",
+      "fallback": "Trigger a Spell Resonator"
+    },
+    "frame": "task",
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "parent": "trickster:cast_spell",
+  "criteria": {
+    "trigger_resonator": {
+      "trigger": "trickster:trigger_resonator"
+    }
+  }
+}

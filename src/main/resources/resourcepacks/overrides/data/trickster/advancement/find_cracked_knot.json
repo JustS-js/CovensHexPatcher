@@ -1,0 +1,31 @@
+{
+  "display": {
+    "icon": {
+      "id": "trickster:cracked_emerald_knot"
+    },
+    "title": {
+      "translate": "advancements.trickster.find_cracked_knot.title",
+      "fallback": "Refractions of the Past"
+    },
+    "description": {
+      "translate": "advancements.trickster.find_cracked_knot.description",
+      "fallback": "Acquire a cracked Knot"
+    },
+    "frame": "task",
+    "announce_to_chat": true,
+    "hidden": true
+  },
+  "parent": "trickster:root",
+  "criteria": {
+    "pickup_echo_knot": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "#trickster:cracked_knots"
+          }
+        ]
+      }
+    }
+  }
+}

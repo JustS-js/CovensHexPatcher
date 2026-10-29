@@ -1,0 +1,24 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:amethyst_shard"
+    },
+    "title": {
+      "translate": "advancements.trickster.cost_ploy.title",
+      "fallback": "Tomfoolery Inc. Certified"
+    },
+    "description": {
+      "translate": "advancements.trickster.cost_ploy.description",
+      "fallback": "Cast a spell which makes use of Tomfoolery Inc.'s Cost Ploy"
+    },
+    "frame": "challenge",
+    "announce_to_chat": true,
+    "hidden": true
+  },
+  "parent": "trickster:cast_spell",
+  "criteria": {
+    "use_cost_ploy": {
+      "trigger": "trickster:use_cost_ploy"
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "display": {
+    "icon": {
+      "id": "trickster:wand"
+    },
+    "title": {
+      "translate": "advancements.trickster.expensive_trick.title",
+      "fallback": "Great Magician"
+    },
+    "description": {
+      "translate": "advancements.trickster.expensive_trick.description",
+      "fallback": "Expend 128kG in a single trick"
+    },
+    "frame": "challenge",
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "parent": "trickster:cast_spell",
+  "criteria": {
+    "use_mana": {
+      "trigger": "trickster:mana_used",
+      "conditions": {
+        "min": 128000
+      }
+    }
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "display": {
+    "icon": {
+      "id": "trickster:astral_knot"
+    },
+    "title": {
+      "translate": "advancements.trickster.astral_knot.title",
+      "fallback": "Stellar Savings Account"
+    },
+    "description": {
+      "translate": "advancements.trickster.astral_knot.description",
+      "fallback": "Acquire an Astral Knot"
+    },
+    "frame": "goal",
+    "announce_to_chat": true,
+    "hidden": true
+  },
+  "parent": "trickster:create_knot",
+  "criteria": {
+    "create_knot": {
+      "trigger": "trickster:create_knot",
+      "conditions": {
+        "item": "trickster:astral_knot"
+      }
+    },
+    "pickup": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "trickster:astral_knot"
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "create_knot",
+      "pickup"
+    ]
+  ]
+}

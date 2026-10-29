@@ -1,0 +1,24 @@
+{
+  "display": {
+    "icon": {
+      "id": "trickster:macro_ring"
+    },
+    "title": {
+      "translate": "advancements.trickster.use_macro.title",
+      "fallback": "Casting²"
+    },
+    "description": {
+      "translate": "advancements.trickster.use_macro.description",
+      "fallback": "Successfully trigger a custom Macro"
+    },
+    "frame": "task",
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "parent": "trickster:inscribe_spell",
+  "criteria": {
+    "use_macro": {
+      "trigger": "trickster:use_macro"
+    }
+  }
+}

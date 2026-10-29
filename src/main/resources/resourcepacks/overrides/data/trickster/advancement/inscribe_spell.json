@@ -1,0 +1,24 @@
+{
+  "display": {
+    "icon": {
+      "id": "trickster:scroll_and_quill"
+    },
+    "title": {
+      "translate": "advancements.trickster.inscribe_spell.title",
+      "fallback": "I'm a Writer!"
+    },
+    "description": {
+      "translate": "advancements.trickster.inscribe_spell.description",
+      "fallback": "Inscribe a fragment onto an item"
+    },
+    "frame": "task",
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "parent": "trickster:cast_spell",
+  "criteria": {
+    "inscribe_spell": {
+      "trigger": "trickster:inscribe_spell"
+    }
+  }
+}

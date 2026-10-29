@@ -1,0 +1,24 @@
+{
+  "display": {
+    "icon": {
+      "id": "trickster:mirror_of_evaluation"
+    },
+    "title": {
+      "translate": "advancements.trickster.cast_spell.title",
+      "fallback": "Pre-Show Prep"
+    },
+    "description": {
+      "translate": "advancements.trickster.cast_spell.description",
+      "fallback": "Execute a world-altering trick"
+    },
+    "frame": "task",
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "parent": "trickster:root",
+  "criteria": {
+    "use_mana": {
+      "trigger": "trickster:mana_used"
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "display": {
+    "icon": {
+      "id": "trickster:nan"
+    },
+    "title": {
+      "translate": "advancements.trickster.nan_number.title",
+      "fallback": "Not an Advancement"
+    },
+    "description": {
+      "translate": "advancements.trickster.nan_number.description",
+      "fallback": "Create NaN"
+    },
+    "frame": "challenge",
+    "announce_to_chat": true,
+    "hidden": true
+  },
+  "parent": "trickster:cast_spell",
+  "criteria": {
+    "nan_number": {
+      "trigger": "trickster:nan_number"
+    }
+  }
+}

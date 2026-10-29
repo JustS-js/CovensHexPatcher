@@ -1,0 +1,31 @@
+{
+  "display": {
+    "icon": {
+      "id": "trickster:ominous_spell_core"
+    },
+    "title": {
+      "translate": "advancements.trickster.ominous_spell_core.title",
+      "fallback": "Best of Both Worlds"
+    },
+    "description": {
+      "translate": "advancements.trickster.ominous_spell_core.description",
+      "fallback": "Acquire an Ominous Spell Core"
+    },
+    "frame": "goal",
+    "announce_to_chat": true,
+    "hidden": true
+  },
+  "parent": "trickster:modular_spell_construct",
+  "criteria": {
+    "pickup_rusted_core": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "trickster:ominous_spell_core"
+          }
+        ]
+      }
+    }
+  }
+}

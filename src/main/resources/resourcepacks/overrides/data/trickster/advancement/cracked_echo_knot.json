@@ -1,0 +1,31 @@
+{
+  "display": {
+    "icon": {
+      "id": "trickster:cracked_echo_knot"
+    },
+    "title": {
+      "translate": "advancements.trickster.cracked_echo_knot.title",
+      "fallback": "Broken and Alone"
+    },
+    "description": {
+      "translate": "advancements.trickster.cracked_echo_knot.description",
+      "fallback": "Acquire a Cracked Echo Knot"
+    },
+    "frame": "task",
+    "announce_to_chat": true,
+    "hidden": true
+  },
+  "parent": "trickster:find_cracked_knot",
+  "criteria": {
+    "pickup_echo_knot": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "trickster:cracked_echo_knot"
+          }
+        ]
+      }
+    }
+  }
+}

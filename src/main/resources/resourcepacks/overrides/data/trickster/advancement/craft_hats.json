@@ -1,0 +1,51 @@
+{
+  "display": {
+    "icon": {
+      "id": "trickster:fez"
+    },
+    "title": {
+      "translate": "advancements.trickster.craft_hats.title",
+      "fallback": "Mad Hatter"
+    },
+    "description": {
+      "translate": "advancements.trickster.craft_hats.description",
+      "fallback": "Have one of each type of hat"
+    },
+    "frame": "challenge",
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "parent": "trickster:root",
+  "criteria": {
+    "top_hat": {
+      "conditions": {
+        "items": [
+          {
+            "items": "trickster:top_hat"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "witch_hat": {
+      "conditions": {
+        "items": [
+          {
+            "items": "trickster:witch_hat"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "fez": {
+      "conditions": {
+        "items": [
+          {
+            "items": "trickster:fez"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "display": {
+    "icon": {
+      "id": "trickster:feyflower"
+    },
+    "title": {
+      "translate": "advancements.trickster.charge_from_feyflower.title",
+      "fallback": "We Have the Moon at Home"
+    },
+    "description": {
+      "translate": "advancements.trickster.charge_from_feyflower.description",
+      "fallback": "Charge a Knot from a Feyflower"
+    },
+    "frame": "task",
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "parent": "trickster:create_knot",
+  "criteria": {
+    "charge": {
+      "trigger": "trickster:charging_from_feyflower"
+    }
+  }
+}

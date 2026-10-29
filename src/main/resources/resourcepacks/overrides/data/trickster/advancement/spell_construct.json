@@ -1,0 +1,31 @@
+{
+  "display": {
+    "icon": {
+      "id": "trickster:spell_construct"
+    },
+    "title": {
+      "translate": "advancements.trickster.spell_construct.title",
+      "fallback": "Don't Do it Yourself"
+    },
+    "description": {
+      "translate": "advancements.trickster.spell_construct.description",
+      "fallback": "Acquire a Spell Construct"
+    },
+    "frame": "task",
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "parent": "trickster:root",
+  "criteria": {
+    "pickup_spell_construct": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "trickster:spell_construct"
+          }
+        ]
+      }
+    }
+  }
+}
