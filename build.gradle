@@ -31,7 +31,8 @@ dependencies {
 
 	// Fabric API. This is technically optional, but you probably want it anyway.
 	modImplementation "net.fabricmc.fabric-api:fabric-api:${project.fabric_api_version}"
-	modCompileOnly "maven.modrinth:enchanted-witchcraft:SG3XtmbY"
+	modCompileOnly "maven.modrinth:enchanted-witchcraft:${project.enchanted_witchcraft_version}"
+	modCompileOnly "maven.modrinth:history-stages:${project.history_stages_version}"
 }
 
 processResources {

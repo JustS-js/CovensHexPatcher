@@ -33,6 +33,7 @@
 		"minecraft": "~1.21.1",
 		"java": ">=21",
 		"fabric-api": "*",
-		"enchanted": ">=4.2.7"
+		"enchanted": ">=4.2.7",
+		"historystages": "*"
 	}
 }

@@ -22,7 +22,7 @@ public class CropBlockAgeFiveMixin {
     private Supplier<? extends ItemLike> seedItem;
 
 	@Inject(method = "getBaseSeedId", at = @At("HEAD"), cancellable = true)
-	private void enchantedpatcher$fixNullSeed(CallbackInfoReturnable<ItemLike> cir) {
+	private void justsmppatcher$fixNullSeed(CallbackInfoReturnable<ItemLike> cir) {
 		if (seedItem != null) return;
 		ResourceLocation id = BuiltInRegistries.BLOCK.getKey((Block) (Object) this);
 		Item seeds = BuiltInRegistries.ITEM.get(id.withSuffix("_seeds"));
