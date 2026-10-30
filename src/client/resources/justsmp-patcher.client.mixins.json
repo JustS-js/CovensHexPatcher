@@ -3,7 +3,7 @@
 	"package": "fun.justs.client.mixin",
 	"compatibilityLevel": "JAVA_21",
 	"client": [
-		"ExampleClientMixin"
+		"LocalizedMarkdownReaderMixin"
 	],
 	"injectors": {
 		"defaultRequire": 1
