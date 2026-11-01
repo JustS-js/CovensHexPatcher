@@ -1,4 +1,4 @@
-package fun.justs.client.mixin;
+package fun.justs.client.mixin.unfocused;
 
 import com.ssblur.unfocused.helper.LocalizedMarkdownReader;
 import net.fabricmc.api.EnvType;

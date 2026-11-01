@@ -3,7 +3,8 @@
 	"package": "fun.justs.client.mixin",
 	"compatibilityLevel": "JAVA_21",
 	"client": [
-		"LocalizedMarkdownReaderMixin"
+		"losttrinkets.ThaGhostRendererPatchMixin",
+		"unfocused.LocalizedMarkdownReaderMixin"
 	],
 	"injectors": {
 		"defaultRequire": 1

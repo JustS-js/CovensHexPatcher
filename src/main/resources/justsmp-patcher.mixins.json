@@ -3,8 +3,9 @@
   "package": "fun.justs.mixin",
   "compatibilityLevel": "JAVA_21",
   "mixins": [
-    "CropBlockAgeFiveMixin",
-    "ServerPlayerMixin"
+    "enchanted.CropBlockAgeFiveMixin",
+    "historystages.ServerPlayerMixin",
+    "losttrinkets.ThaGhostTrinketMixin"
   ],
   "injectors": {
     "defaultRequire": 1

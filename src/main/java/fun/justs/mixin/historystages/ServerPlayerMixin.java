@@ -1,4 +1,4 @@
-package fun.justs.mixin;
+package fun.justs.mixin.historystages;
 
 import net.bananemdnsa.historystages.platform.bus.EventBus;
 import net.bananemdnsa.historystages.platform.event.entity.EntityTravelToDimensionEvent;

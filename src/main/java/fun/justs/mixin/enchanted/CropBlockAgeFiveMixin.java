@@ -1,4 +1,4 @@
-package fun.justs.mixin;
+package fun.justs.mixin.enchanted;
 
 import net.favouriteless.enchanted.common.blocks.crops.CropBlockAgeFive;
 import net.minecraft.core.registries.BuiltInRegistries;
