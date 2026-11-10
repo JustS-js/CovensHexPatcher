@@ -1,4 +1,4 @@
-# JustSMPPatcher
+# Coven's Hex Patcher
 
 ## What is Patched?
 

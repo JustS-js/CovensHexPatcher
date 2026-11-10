@@ -1,30 +1,30 @@
 {
 	"schemaVersion": 1,
-	"id": "justsmp-patcher",
+	"id": "covenshexpatcher",
 	"version": "${version}",
-	"name": "JustSMPPatcher",
-	"description": "Small Patches for JUSTSMP modpack.",
+	"name": "Coven's Hex Patcher",
+	"description": "Small patches for \"Coven's Hex\" modpack.",
 	"authors": [
 		"Just_S"
 	],
 	"contact": {
-		"sources": "https://github.com/JustS-js/JustSMPPatcher"
+		"sources": "https://gitlab.com/Just_S/covenshexpatcher"
 	},
 	"license": "CC0-1.0",
-	"icon": "assets/justsmp-patcher/icon.png",
+	"icon": "assets/covenshexpatcher/icon.png",
 	"environment": "*",
 	"entrypoints": {
 		"main": [
-			"fun.justs.JustSMPPatcher"
+          "fun.justs.CovensHexPatcher"
 		],
 		"client": [
-			"fun.justs.client.JustSMPPatcherClient"
+			"fun.justs.client.CovensHexPatcherClient"
 		]
 	},
 	"mixins": [
-		"justsmp-patcher.mixins.json",
+		"covenshexpatcher.mixins.json",
 		{
-			"config": "justsmp-patcher.client.mixins.json",
+			"config": "covenshexpatcher.client.mixins.json",
 			"environment": "client"
 		}
 	],
