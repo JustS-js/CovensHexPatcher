@@ -1,15 +1,16 @@
 {
-	"required": true,
-	"package": "fun.justs.client.mixin",
-	"compatibilityLevel": "JAVA_21",
-	"client": [
-		"losttrinkets.ThaGhostRendererPatchMixin",
-		"unfocused.LocalizedMarkdownReaderMixin"
-	],
-	"injectors": {
-		"defaultRequire": 1
-	},
-	"overwrites": {
-		"requireAnnotations": true
-	}
+  "required": true,
+  "package": "fun.justs.client.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "losttrinkets.ThaGhostRendererPatchMixin",
+    "unfocused.LocalizedMarkdownReaderMixin",
+    "elixirum.RecipeDisplayMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "overwrites": {
+    "requireAnnotations": true
+  }
 }

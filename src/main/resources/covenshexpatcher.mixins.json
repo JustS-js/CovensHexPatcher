@@ -5,12 +5,13 @@
   "mixins": [
     "enchanted.CropBlockAgeFiveMixin",
     "historystages.ServerPlayerMixin",
-    "losttrinkets.ThaGhostTrinketMixin"
+    "losttrinkets.ThaGhostTrinketMixin",
+    "elixirum.ElixirumLiteralMixin"
   ],
   "injectors": {
     "defaultRequire": 1
   },
   "overwrites": {
     "requireAnnotations": true
-	}
+  }
 }
