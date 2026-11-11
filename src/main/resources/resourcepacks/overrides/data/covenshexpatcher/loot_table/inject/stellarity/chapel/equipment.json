@@ -1,0 +1,29 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "losttrinkets:ruby_heart",
+          "weight": 4
+        },
+        {
+          "type": "minecraft:item",
+          "name": "losttrinkets:magical_herbs",
+          "weight": 4
+        },
+        {
+          "type": "minecraft:item",
+          "name": "losttrinkets:tha_spirit",
+          "weight": 4
+        },
+        {
+          "type": "minecraft:empty",
+          "weight": 48
+        }
+      ]
+    }
+  ]
+}

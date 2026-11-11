@@ -1,0 +1,34 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "losttrinkets:mad_piggy",
+          "weight": 4
+        },
+        {
+          "type": "minecraft:item",
+          "name": "losttrinkets:golden_melon",
+          "weight": 4
+        },
+        {
+          "type": "minecraft:item",
+          "name": "losttrinkets:piggy",
+          "weight": 4
+        },
+        {
+          "type": "minecraft:item",
+          "name": "losttrinkets:golden_skull",
+          "weight": 4
+        },
+        {
+          "type": "minecraft:empty",
+          "weight": 251
+        }
+      ]
+    }
+  ]
+}

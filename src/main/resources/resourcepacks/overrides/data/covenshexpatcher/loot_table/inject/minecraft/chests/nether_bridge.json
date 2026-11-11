@@ -1,0 +1,49 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "losttrinkets:blaze_heart",
+          "weight": 4
+        },
+        {
+          "type": "minecraft:item",
+          "name": "losttrinkets:fire_mind",
+          "weight": 4
+        },
+        {
+          "type": "minecraft:item",
+          "name": "losttrinkets:ember",
+          "weight": 4
+        },
+        {
+          "type": "minecraft:item",
+          "name": "losttrinkets:wither_hand",
+          "weight": 4
+        },
+        {
+          "type": "minecraft:item",
+          "name": "losttrinkets:tea_leaf",
+          "weight": 4
+        },
+        {
+          "type": "minecraft:item",
+          "name": "losttrinkets:ash_gloves",
+          "weight": 4
+        },
+        {
+          "type": "minecraft:item",
+          "name": "losttrinkets:mad_aura",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:empty",
+          "weight": 225
+        }
+      ]
+    }
+  ]
+}

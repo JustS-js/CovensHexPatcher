@@ -1,0 +1,39 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "losttrinkets:miners_pick",
+          "weight": 4
+        },
+        {
+          "type": "minecraft:item",
+          "name": "losttrinkets:magneto",
+          "weight": 4
+        },
+        {
+          "type": "minecraft:item",
+          "name": "losttrinkets:glass_shards",
+          "weight": 4
+        },
+        {
+          "type": "minecraft:item",
+          "name": "losttrinkets:tha_spider",
+          "weight": 4
+        },
+        {
+          "type": "minecraft:item",
+          "name": "losttrinkets:tha_bat",
+          "weight": 4
+        },
+        {
+          "type": "minecraft:empty",
+          "weight": 313
+        }
+      ]
+    }
+  ]
+}

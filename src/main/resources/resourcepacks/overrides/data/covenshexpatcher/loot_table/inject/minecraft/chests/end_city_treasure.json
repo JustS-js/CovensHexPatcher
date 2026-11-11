@@ -1,0 +1,29 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "losttrinkets:warm_void",
+          "weight": 4
+        },
+        {
+          "type": "minecraft:item",
+          "name": "losttrinkets:sticky_mind",
+          "weight": 4
+        },
+        {
+          "type": "minecraft:item",
+          "name": "losttrinkets:blank_eyes",
+          "weight": 4
+        },
+        {
+          "type": "minecraft:empty",
+          "weight": 68
+        }
+      ]
+    }
+  ]
+}
