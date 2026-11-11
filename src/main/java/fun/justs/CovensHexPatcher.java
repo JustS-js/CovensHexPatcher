@@ -12,7 +12,7 @@ import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 
 public class CovensHexPatcher implements ModInitializer {
-	public static final String MOD_ID = "justsmp-patcher";
+	public static final String MOD_ID = "covenshexpatcher";
 	public static final Logger LOGGER = LoggerFactory.getLogger(MOD_ID);
 
 	@Override
@@ -20,8 +20,8 @@ public class CovensHexPatcher implements ModInitializer {
 		FabricLoader.getInstance().getModContainer(MOD_ID).ifPresent(mod ->
 				ResourceManagerHelper.registerBuiltinResourcePack(
 						ResourceLocation.fromNamespaceAndPath(MOD_ID, "overrides"), mod,
-						Component.translatable("pack.justsmp-patcher.overrides"),
+						Component.translatable("pack.covenshexpatcher.overrides"),
 						ResourcePackActivationType.ALWAYS_ENABLED));
-		LOGGER.info("JUSTSMP patched and ready!");
+		LOGGER.info("Coven's Hex patched and ready!");
 	}
 }
