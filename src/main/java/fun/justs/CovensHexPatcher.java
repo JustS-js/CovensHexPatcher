@@ -22,6 +22,7 @@ public class CovensHexPatcher implements ModInitializer {
 						ResourceLocation.fromNamespaceAndPath(MOD_ID, "overrides"), mod,
 						Component.translatable("pack.covenshexpatcher.overrides"),
 						ResourcePackActivationType.ALWAYS_ENABLED));
+		LootInjections.register();
 		LOGGER.info("Coven's Hex patched and ready!");
 	}
 }
