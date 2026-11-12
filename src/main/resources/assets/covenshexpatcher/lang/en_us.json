@@ -1,3 +1,6 @@
 {
-  "pack.justsmp-patcher.overrides": "JUSTSMP: mod data fixes"
+  "pack.covenshexpatcher.overrides": "Coven's Hex: mod data fixes",
+  "covenshexpatcher.blunder.too_deep": "Value is nested deeper than %s levels",
+  "covenshexpatcher.blunder.too_many_pins": "Too many pinned chunks in this dimension (%s)",
+  "covenshexpatcher.blunder.too_many_bars": "Too many bars (%s)"
 }

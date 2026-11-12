@@ -1,3 +1,6 @@
 {
-  "pack.justsmp-patcher.overrides": "JUSTSMP: исправления данных модов"
+  "pack.covenshexpatcher.overrides": "Coven's Hex: исправления данных модов",
+  "covenshexpatcher.blunder.too_deep": "Значение вложено глубже %s уровней",
+  "covenshexpatcher.blunder.too_many_pins": "Слишком много закреплённых чанков в этом измерении (%s)",
+  "covenshexpatcher.blunder.too_many_bars": "Слишком много полосок (%s)"
 }

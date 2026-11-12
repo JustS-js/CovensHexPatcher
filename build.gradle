@@ -5,6 +5,9 @@ plugins {
 
 repositories {
 	maven { url = "https://maven.architectury.dev/" }         // Architectury
+	maven { url = "https://maven.ladysnake.org/releases" }    // Cardinal Components (Trickster)
+	mavenCentral()                                              // vavr (Trickster)
+	maven { url = "https://maven.wispforest.io/releases" }   // endec (owo-lib)
 	exclusiveContent {
 		forRepository {
 			maven { name = "Modrinth"; url = "https://api.modrinth.com/maven" }
@@ -40,6 +43,16 @@ dependencies {
 	modCompileOnly "dev.architectury:architectury-fabric:${project.architectury_version}"
 	modCompileOnly "maven.modrinth:scriptor-magicae:${project.scriptor_version}"
 	modCompileOnly "net.fabricmc:fabric-language-kotlin:${project.fabric_kotlin_version}"
+	modCompileOnly "maven.modrinth:trickster:${project.trickster_version}"
+	modCompileOnly "maven.modrinth:owo-lib:${project.owo_version}"
+	modCompileOnly "maven.modrinth:partytrick:${project.partytrick_version}"
+	modCompileOnly "maven.modrinth:trickster-math-tricks:${project.math_tricks_version}"
+	modCompileOnly "maven.modrinth:ledger:${project.ledger_version}"
+	modCompileOnly "maven.modrinth:accessories:${project.accessories_version}"
+	modCompileOnly "org.ladysnake.cardinal-components-api:cardinal-components-base:${project.cca_version}"
+	modCompileOnly "org.ladysnake.cardinal-components-api:cardinal-components-entity:${project.cca_version}"
+	compileOnly "io.vavr:vavr:${project.vavr_version}"
+	compileOnly "io.wispforest:endec:${project.endec_version}"
 }
 
 processResources {
