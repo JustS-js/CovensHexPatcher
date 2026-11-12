@@ -33,6 +33,7 @@ dependencies {
 	// Fabric API. This is technically optional, but you probably want it anyway.
 	modImplementation "net.fabricmc.fabric-api:fabric-api:${project.fabric_api_version}"
 	modCompileOnly "maven.modrinth:enchanted-witchcraft:${project.enchanted_witchcraft_version}"
+	modCompileOnly "maven.modrinth:stateobserver:${project.stateobserver_version}"
 	modCompileOnly "maven.modrinth:history-stages:${project.history_stages_version}"
 	modCompileOnly "maven.modrinth:unfocused:${project.unfocused_version}"
 	modCompileOnly "maven.modrinth:lost-trinkets-renewed:${project.lost_trinkets_version}"
