@@ -37,6 +37,8 @@ dependencies {
 	modCompileOnly "maven.modrinth:unfocused:${project.unfocused_version}"
 	modCompileOnly "maven.modrinth:lost-trinkets-renewed:${project.lost_trinkets_version}"
 	modCompileOnly "dev.architectury:architectury-fabric:${project.architectury_version}"
+	modCompileOnly "maven.modrinth:scriptor-magicae:${project.scriptor_version}"
+	modCompileOnly "net.fabricmc:fabric-language-kotlin:${project.fabric_kotlin_version}"
 }
 
 processResources {

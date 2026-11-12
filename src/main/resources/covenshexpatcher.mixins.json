@@ -6,7 +6,19 @@
     "enchanted.CropBlockAgeFiveMixin",
     "historystages.ServerPlayerMixin",
     "losttrinkets.ThaGhostTrinketMixin",
-    "elixirum.ElixirumLiteralMixin"
+    "elixirum.ElixirumLiteralMixin",
+    "scriptor.CastingLecternBlockEntityMixin",
+    "scriptor.ChalkBlockEntityMixin",
+    "scriptor.ContainerTargetableMixin",
+    "scriptor.DictionaryMenuMixin",
+    "scriptor.DictionarySavedDataMixin",
+    "scriptor.MinecraftServerExtensionMixin",
+    "scriptor.NetworkManagerMixin",
+    "scriptor.OffsetDescriptorMixin",
+    "scriptor.PhasedBlockBlockEntityMixin",
+    "scriptor.SpellMixin",
+    "scriptor.TraceNetworkMixin",
+    "scriptor.WritingTableMenuMixin"
   ],
   "injectors": {
     "defaultRequire": 1

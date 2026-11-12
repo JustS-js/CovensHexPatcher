@@ -34,6 +34,8 @@
 		"java": ">=21",
 		"fabric-api": "*",
 		"enchanted": ">=4.2.7",
-		"historystages": "*"
+		"historystages": "*",
+		"scriptor": ">=2.0.14-1.21.1",
+		"unfocused": "*"
 	}
 }
