@@ -6,7 +6,6 @@ import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.injection.At;
 import org.spongepowered.asm.mixin.injection.ModifyVariable;
 
-/** Р11: volume had no upper bound (MASTER category), one cast was heard across the whole world. */
 @Mixin(PlaySoundTrick.class)
 public abstract class PlaySoundTrickMixin {
     @ModifyVariable(method = "play", remap = false, at = @At("STORE"), index = 7)

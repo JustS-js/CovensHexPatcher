@@ -12,10 +12,6 @@ import org.spongepowered.asm.mixin.injection.At;
 
 import java.util.HashMap;
 
-/**
- * Р9: the cost used the distance from the entity to the offset vector, but the move is relative,
- * so a long move could cost almost nothing. The per-tick running total was also never stored.
- */
 @Mixin(MoveDecorativeEntityTrick.class)
 public abstract class MoveDecorativeEntityTrickMixin {
     @WrapOperation(method = "move", remap = false, at = @At(value = "INVOKE", remap = true,

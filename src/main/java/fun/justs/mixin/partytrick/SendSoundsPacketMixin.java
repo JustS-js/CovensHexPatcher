@@ -13,7 +13,6 @@ import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
 
 import java.util.List;
 
-/** К9, П5: the client chose the UUID key and the list size; the map was never cleaned. */
 @Mixin(SendSoundsPacket.class)
 public abstract class SendSoundsPacketMixin {
     @Shadow(remap = false) public abstract List<ResourceLocation> sounds();
