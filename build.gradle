@@ -51,6 +51,9 @@ dependencies {
 	modCompileOnly "maven.modrinth:accessories:${project.accessories_version}"
 	modCompileOnly "org.ladysnake.cardinal-components-api:cardinal-components-base:${project.cca_version}"
 	modCompileOnly "org.ladysnake.cardinal-components-api:cardinal-components-entity:${project.cca_version}"
+	modCompileOnly "maven.modrinth:9jxwkYQL:${project.sophisticated_core_version}"
+	modCompileOnly "maven.modrinth:ouNrBQtq:${project.sophisticated_backpacks_version}"
+	modCompileOnly "maven.modrinth:iHtpVwJL:${project.sophisticated_storage_version}"
 	compileOnly "io.vavr:vavr:${project.vavr_version}"
 	compileOnly "io.wispforest:endec:${project.endec_version}"
 }

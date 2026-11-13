@@ -39,6 +39,9 @@
 		"unfocused": "*",
 		"trickster": ">=2.0.0-beta.57",
 		"partytrick": "*",
-		"trickster-math-tricks": "*"
+		"trickster-math-tricks": "*",
+		"sophisticatedcore": "*",
+		"sophisticatedbackpacks": "*",
+		"sophisticatedstorage": "*"
 	}
 }
