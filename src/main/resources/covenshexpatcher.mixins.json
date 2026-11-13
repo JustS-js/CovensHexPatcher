@@ -3,6 +3,7 @@
   "package": "fun.justs.mixin",
   "compatibilityLevel": "JAVA_21",
   "mixins": [
+    "elixirum.BrewingStandHooksMixin",
     "elixirum.ElixirumLiteralMixin",
     "enchanted.AltarBlockEntityAccessor",
     "enchanted.AltarBlockMixin",
@@ -36,6 +37,7 @@
     "partytrick.PlaySoundTrickMixin",
     "partytrick.SendSoundsPacketMixin",
     "partytrick.ServerSoundStorageAccessor",
+    "potionsauce.BrewingStandBlockEntityMixin",
     "scriptor.CastingLecternBlockEntityMixin",
     "scriptor.ChalkBlockEntityMixin",
     "scriptor.ContainerTargetableMixin",

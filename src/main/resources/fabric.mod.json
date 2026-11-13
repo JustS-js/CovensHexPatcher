@@ -42,6 +42,8 @@
 		"trickster-math-tricks": "*",
 		"sophisticatedcore": "*",
 		"sophisticatedbackpacks": "*",
-		"sophisticatedstorage": "*"
+		"sophisticatedstorage": "*",
+		"elixirum": ">=0.2.2",
+		"potionsauce": "*"
 	}
 }
