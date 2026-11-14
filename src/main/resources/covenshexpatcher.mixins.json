@@ -42,6 +42,7 @@
     "enchanted.TransposeBlocksRiteMixin",
     "enchanted.VoodooItemEntityMixin",
     "enchanted.WitchOvenBlockEntityMixin",
+    "gateways.PortalDataManagerMixin",
     "historystages.ServerPlayerMixin",
     "losttrinkets.ThaGhostTrinketMixin",
     "mathtricks.QuaternionFragmentMixin",
