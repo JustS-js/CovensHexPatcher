@@ -55,6 +55,7 @@ dependencies {
 	modCompileOnly "maven.modrinth:ouNrBQtq:${project.sophisticated_backpacks_version}"
 	modCompileOnly "maven.modrinth:iHtpVwJL:${project.sophisticated_storage_version}"
 	modCompileOnly "maven.modrinth:oYe4cXFm:${project.elixirum_version}"
+	modCompileOnly "maven.modrinth:4KjqhPc9:${project.surveyor_version}"
 	modCompileOnly "maven.modrinth:hIu9KJTT:${project.brewin_version}"
 	modCompileOnly "maven.modrinth:lkwjObIy:${project.yagm_version}"
 	modCompileOnly "maven.modrinth:RH2KUdKJ:${project.octolib_version}"

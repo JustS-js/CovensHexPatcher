@@ -82,6 +82,7 @@
     "sophisticated.UpgradeContainerBaseAccessor",
     "sophisticated.UpgradeWrapperBaseAccessor",
     "sophisticated.XpPumpUpgradeWrapperMixin",
+    "surveyor.WorldLandmarksMixin",
     "trickster.BlunderUtilMixin",
     "trickster.ChangeWeightTrickMixin",
     "trickster.CrackedEchoKnotMixin",

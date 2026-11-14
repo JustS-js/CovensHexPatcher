@@ -5,7 +5,8 @@
   "client": [
     "losttrinkets.ThaGhostRendererPatchMixin",
     "unfocused.LocalizedMarkdownReaderMixin",
-    "elixirum.RecipeDisplayMixin"
+    "elixirum.RecipeDisplayMixin",
+    "surveyor.ClientSummaryMixin"
   ],
   "injectors": {
     "defaultRequire": 1
