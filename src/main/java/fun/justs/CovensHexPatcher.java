@@ -1,5 +1,6 @@
 package fun.justs;
 
+import fun.justs.artistry.ArtistryGuard;
 import fun.justs.trickster.TricksterGuard;
 import net.fabricmc.api.ModInitializer;
 
@@ -25,6 +26,7 @@ public class CovensHexPatcher implements ModInitializer {
 						ResourcePackActivationType.ALWAYS_ENABLED));
 		LootInjections.register();
 		TricksterGuard.register();
+		ArtistryGuard.register();
 		LOGGER.info("Coven's Hex patched and ready!");
 	}
 }
