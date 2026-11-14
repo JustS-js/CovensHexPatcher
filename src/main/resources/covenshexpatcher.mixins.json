@@ -18,6 +18,8 @@
     "brewin.KegPlaceRecipeMixin",
     "elixirum.BrewingStandHooksMixin",
     "elixirum.ElixirumLiteralMixin",
+    "elixirum.ElixirumProfileMixin",
+    "elixirum.ServerElixirumProfileMixin",
     "enchanted.AltarBlockEntityAccessor",
     "enchanted.AltarBlockMixin",
     "enchanted.BedTaglockSavedDataMixin",
