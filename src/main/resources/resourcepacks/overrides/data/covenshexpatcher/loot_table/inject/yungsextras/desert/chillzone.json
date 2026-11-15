@@ -6,12 +6,7 @@
       "entries": [
         {
           "type": "minecraft:item",
-          "name": "losttrinkets:karma",
-          "weight": 4
-        },
-        {
-          "type": "minecraft:item",
-          "name": "losttrinkets:tha_golem",
+          "name": "losttrinkets:luck_coin",
           "weight": 4
         },
         {
@@ -21,7 +16,7 @@
         },
         {
           "type": "minecraft:empty",
-          "weight": 388
+          "weight": 152
         }
       ]
     }

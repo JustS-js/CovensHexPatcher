@@ -1,5 +1,6 @@
 package fun.justs;
 
+import net.fabricmc.fabric.api.event.Event;
 import net.fabricmc.fabric.api.loot.v3.LootTableEvents;
 import net.fabricmc.loader.api.FabricLoader;
 import net.minecraft.core.registries.Registries;
@@ -19,13 +20,18 @@ import java.util.stream.Stream;
 
 public final class LootInjections {
 	private static final String DIR = "resourcepacks/overrides/data/" + CovensHexPatcher.MOD_ID + "/loot_table/inject";
+	// Runs after the default phase: other mods (Vanilla Backport) add entries to the FIRST pool of a table.
+	// When a table is empty (Stellarity replaces minecraft:chests/end_city_treasure with {}), our pool was that
+	// first pool, got their items mixed in and the trinket chance dropped from 15 % to 3 %.
+	private static final ResourceLocation PHASE = ResourceLocation.fromNamespaceAndPath(CovensHexPatcher.MOD_ID, "trinket_injections");
 
 	private LootInjections() {}
 
 	public static void register() {
 		Set<ResourceLocation> targets = findTargets();
 		CovensHexPatcher.LOGGER.info("Loot injections: {}", targets.size());
-		LootTableEvents.MODIFY.register((key, tableBuilder, source, registries) -> {
+		LootTableEvents.MODIFY.addPhaseOrdering(Event.DEFAULT_PHASE, PHASE);
+		LootTableEvents.MODIFY.register(PHASE, (key, tableBuilder, source, registries) -> {
 			ResourceLocation id = key.location();
 			if (targets.contains(id)) {
 				ResourceKey<LootTable> inject = ResourceKey.create(Registries.LOOT_TABLE, ResourceLocation.fromNamespaceAndPath(

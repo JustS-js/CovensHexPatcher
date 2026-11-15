@@ -6,22 +6,22 @@
       "entries": [
         {
           "type": "minecraft:item",
-          "name": "losttrinkets:karma",
+          "name": "losttrinkets:minds_eye",
           "weight": 4
         },
         {
           "type": "minecraft:item",
-          "name": "losttrinkets:tha_golem",
+          "name": "losttrinkets:tha_ghost",
           "weight": 4
         },
         {
           "type": "minecraft:item",
-          "name": "losttrinkets:lunch_bag",
-          "weight": 4
+          "name": "losttrinkets:tha_spirit",
+          "weight": 1
         },
         {
           "type": "minecraft:empty",
-          "weight": 388
+          "weight": 81
         }
       ]
     }

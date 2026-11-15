@@ -6,22 +6,27 @@
       "entries": [
         {
           "type": "minecraft:item",
-          "name": "losttrinkets:karma",
+          "name": "losttrinkets:creepo",
           "weight": 4
         },
         {
           "type": "minecraft:item",
-          "name": "losttrinkets:tha_golem",
+          "name": "losttrinkets:slingshot",
           "weight": 4
         },
         {
           "type": "minecraft:item",
-          "name": "losttrinkets:lunch_bag",
+          "name": "losttrinkets:butchers_cleaver",
+          "weight": 4
+        },
+        {
+          "type": "minecraft:item",
+          "name": "losttrinkets:big_foot",
           "weight": 4
         },
         {
           "type": "minecraft:empty",
-          "weight": 388
+          "weight": 517
         }
       ]
     }

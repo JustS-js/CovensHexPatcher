@@ -1,0 +1,29 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "losttrinkets:butchers_cleaver",
+          "weight": 4
+        },
+        {
+          "type": "minecraft:item",
+          "name": "losttrinkets:big_foot",
+          "weight": 4
+        },
+        {
+          "type": "minecraft:item",
+          "name": "losttrinkets:golden_skull",
+          "weight": 4
+        },
+        {
+          "type": "minecraft:empty",
+          "weight": 138
+        }
+      ]
+    }
+  ]
+}
