@@ -68,6 +68,8 @@ dependencies {
 	modCompileOnly "maven.modrinth:lkwjObIy:${project.yagm_version}"
 	modCompileOnly "maven.modrinth:RH2KUdKJ:${project.octolib_version}"
 	modCompileOnly "maven.modrinth:bGZucUcH:${project.artistry_version}"
+	modCompileOnly "maven.modrinth:illager-invasion:${project.illager_invasion_version}"
+	modCompileOnly "maven.modrinth:eternal-nether:${project.eternal_nether_version}"
 	compileOnly "io.vavr:vavr:${project.vavr_version}"
 	compileOnly "io.wispforest:endec:${project.endec_version}"
 }
