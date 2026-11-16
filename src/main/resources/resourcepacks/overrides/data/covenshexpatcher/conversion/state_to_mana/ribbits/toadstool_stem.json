@@ -1,0 +1,8 @@
+{
+  "target": "ribbits:toadstool_stem",
+  "rules": [
+    {
+      "mana": 24.0
+    }
+  ]
+}

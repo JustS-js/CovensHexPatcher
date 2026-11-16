@@ -1,0 +1,8 @@
+{
+  "target": "natures_spirit:desert_turnip_stem",
+  "rules": [
+    {
+      "mana": 4.0
+    }
+  ]
+}

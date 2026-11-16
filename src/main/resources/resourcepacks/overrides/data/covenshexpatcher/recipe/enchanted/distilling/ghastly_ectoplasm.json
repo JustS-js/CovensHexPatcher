@@ -1,0 +1,23 @@
+{
+  "type": "enchanted:distilling",
+  "ingredients": [
+    {
+      "count": 3,
+      "id": "enchanted:clay_jar"
+    },
+    {
+      "count": 1,
+      "id": "cinderscapes:ghastly_ectoplasm"
+    }
+  ],
+  "results": [
+    {
+      "count": 2,
+      "id": "enchanted:ender_dew"
+    },
+    {
+      "count": 1,
+      "id": "enchanted:foul_fume"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "items": [
+    {
+      "id": "sophisticatedstorage:upgrade_base",
+      "count": 1
+    },
+    {
+      "id": "enchanted:ender_dew",
+      "count": 1
+    },
+    {
+      "id": "minecraft:obsidian",
+      "count": 1
+    },
+    {
+      "id": "enchanted:reek_of_misfortune",
+      "count": 1
+    }
+  ],
+  "shapes": {
+    "enchanted:small_circle": "enchanted:otherwhere_chalk"
+  },
+  "power": 1000,
+  "factory": {
+    "type": "enchanted:create_item",
+    "items": [
+      {
+        "id": "sophisticatedstorage:void_upgrade",
+        "count": 1
+      }
+    ]
+  }
+}

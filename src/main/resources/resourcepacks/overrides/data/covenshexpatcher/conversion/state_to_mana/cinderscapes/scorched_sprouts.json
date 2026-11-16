@@ -1,0 +1,8 @@
+{
+  "target": "cinderscapes:scorched_sprouts",
+  "rules": [
+    {
+      "mana": 2.0
+    }
+  ]
+}

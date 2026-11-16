@@ -1,0 +1,20 @@
+[
+  {
+    "extremis": true,
+    "mutagens": [
+      "minecraft:sculk_shrieker"
+    ],
+    "result": "enchanted:blood_poppy",
+    "weight": 10
+  },
+  {
+    "extremis": false,
+    "mutagens": [
+      "minecraft:mud",
+      "minecraft:mangrove_roots",
+      "minecraft:muddy_mangrove_roots"
+    ],
+    "result": "ribbits:toadstool",
+    "weight": 10
+  }
+]

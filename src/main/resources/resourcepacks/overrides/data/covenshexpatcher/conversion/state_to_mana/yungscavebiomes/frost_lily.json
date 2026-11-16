@@ -1,0 +1,8 @@
+{
+  "target": "yungscavebiomes:frost_lily",
+  "rules": [
+    {
+      "mana": 6.0
+    }
+  ]
+}

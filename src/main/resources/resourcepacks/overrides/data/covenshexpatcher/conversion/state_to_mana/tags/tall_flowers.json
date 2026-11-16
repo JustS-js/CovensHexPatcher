@@ -1,0 +1,9 @@
+{
+  "target": "#minecraft:tall_flowers",
+  "block": "minecraft:lilac",
+  "rules": [
+    {
+      "mana": 8.0
+    }
+  ]
+}

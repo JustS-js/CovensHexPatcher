@@ -1,0 +1,8 @@
+{
+  "target": "galosphere:lichen_roots",
+  "rules": [
+    {
+      "mana": 2.0
+    }
+  ]
+}

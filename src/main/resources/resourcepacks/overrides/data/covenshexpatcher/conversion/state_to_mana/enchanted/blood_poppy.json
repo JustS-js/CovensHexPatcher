@@ -1,0 +1,9 @@
+{
+  "target": "enchanted:blood_poppy",
+  "rules": [
+    {
+      "mana": 48.0
+    }
+  ],
+  "replace": true
+}

@@ -1,0 +1,7 @@
+{
+  "essences": {
+    "elixirum:nausea": 12,
+    "elixirum:strength": 12
+  },
+  "target": "enchanted:mandrake_root"
+}

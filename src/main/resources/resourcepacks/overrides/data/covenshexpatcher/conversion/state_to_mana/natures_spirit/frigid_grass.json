@@ -1,0 +1,8 @@
+{
+  "target": "natures_spirit:frigid_grass",
+  "rules": [
+    {
+      "mana": 2.0
+    }
+  ]
+}

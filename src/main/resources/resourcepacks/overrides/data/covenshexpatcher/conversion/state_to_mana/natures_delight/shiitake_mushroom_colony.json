@@ -1,0 +1,29 @@
+{
+  "target": "natures_delight:shiitake_mushroom_colony",
+  "rules": [
+    {
+      "mana": 8.0,
+      "properties": {
+        "age": "0"
+      }
+    },
+    {
+      "mana": 12.0,
+      "properties": {
+        "age": "1"
+      }
+    },
+    {
+      "mana": 16.0,
+      "properties": {
+        "age": "2"
+      }
+    },
+    {
+      "mana": 24.0,
+      "properties": {
+        "age": "3"
+      }
+    }
+  ]
+}

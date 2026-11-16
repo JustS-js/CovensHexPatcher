@@ -1,0 +1,8 @@
+{
+  "target": "yungscavebiomes:prickly_vines",
+  "rules": [
+    {
+      "mana": 2.0
+    }
+  ]
+}

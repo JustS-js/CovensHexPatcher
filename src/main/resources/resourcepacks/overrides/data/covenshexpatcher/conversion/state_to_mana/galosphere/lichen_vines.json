@@ -1,0 +1,8 @@
+{
+  "target": "galosphere:lichen_vines",
+  "rules": [
+    {
+      "mana": 4.0
+    }
+  ]
+}

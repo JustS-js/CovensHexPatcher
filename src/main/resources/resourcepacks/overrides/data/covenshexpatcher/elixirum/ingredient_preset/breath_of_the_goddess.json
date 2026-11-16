@@ -1,0 +1,7 @@
+{
+  "essences": {
+    "covenshexpatcher:fall_resistance": 14,
+    "elixirum:slow_falling": 8
+  },
+  "target": "enchanted:breath_of_the_goddess"
+}

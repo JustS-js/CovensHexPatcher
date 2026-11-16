@@ -1,0 +1,8 @@
+{
+  "target": "natures_spirit:sedge_grass",
+  "rules": [
+    {
+      "mana": 2.0
+    }
+  ]
+}

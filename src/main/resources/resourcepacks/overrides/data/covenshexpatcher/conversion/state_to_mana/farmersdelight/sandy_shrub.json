@@ -1,0 +1,8 @@
+{
+  "target": "farmersdelight:sandy_shrub",
+  "rules": [
+    {
+      "mana": 2.0
+    }
+  ]
+}

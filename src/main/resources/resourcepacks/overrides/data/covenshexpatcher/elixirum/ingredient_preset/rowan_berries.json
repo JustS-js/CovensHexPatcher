@@ -1,0 +1,7 @@
+{
+  "essences": {
+    "elixirum:resistance": 10,
+    "covenshexpatcher:magic_resistance": 10
+  },
+  "target": "enchanted:rowan_berries"
+}

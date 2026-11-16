@@ -1,0 +1,10 @@
+{
+  "type": "enchanted:byproduct",
+  "ingredient": {
+    "item": "natures_spirit:larch_sapling"
+  },
+  "result": {
+    "count": 1,
+    "id": "enchanted:hint_of_rebirth"
+  }
+}

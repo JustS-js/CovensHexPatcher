@@ -24,6 +24,229 @@
           "weight": 66
         }
       ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "elixirum:elixir",
+          "weight": 3,
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "elixirum:elixir_contents": {
+                  "effects": [
+                    {
+                      "essence": "elixirum:regeneration",
+                      "amplifierWeight": 30,
+                      "durationWeight": 60,
+                      "ingredients": 3
+                    }
+                  ],
+                  "color": 13458603
+                }
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "elixirum:elixir",
+          "weight": 3,
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "elixirum:elixir_contents": {
+                  "effects": [
+                    {
+                      "essence": "elixirum:night_vision",
+                      "amplifierWeight": 20,
+                      "durationWeight": 70,
+                      "ingredients": 3
+                    }
+                  ],
+                  "color": 2039713
+                }
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "elixirum:elixir",
+          "weight": 2,
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "elixirum:elixir_contents": {
+                  "effects": [
+                    {
+                      "essence": "elixirum:invisibility",
+                      "amplifierWeight": 20,
+                      "durationWeight": 60,
+                      "ingredients": 3
+                    }
+                  ],
+                  "color": 8356754
+                }
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "elixirum:elixir",
+          "weight": 2,
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "elixirum:elixir_contents": {
+                  "effects": [
+                    {
+                      "essence": "elixirum:slow_falling",
+                      "amplifierWeight": 20,
+                      "durationWeight": 70,
+                      "ingredients": 3
+                    }
+                  ],
+                  "color": 16251104
+                }
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "elixirum:elixir",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "elixirum:elixir_contents": {
+                  "effects": [
+                    {
+                      "essence": "covenshexpatcher:fall_resistance",
+                      "amplifierWeight": 20,
+                      "durationWeight": 60,
+                      "ingredients": 3
+                    }
+                  ],
+                  "color": 7360570
+                }
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:empty",
+          "weight": 9
+        }
+      ]
+    },
+    {
+      "rolls": {
+        "type": "minecraft:uniform",
+        "min": 0,
+        "max": 2
+      },
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "enchanted:belladonna_seeds",
+          "weight": 3,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 1,
+                "max": 3
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "enchanted:mandrake_seeds",
+          "weight": 3,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 1,
+                "max": 3
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "enchanted:wolfsbane_seeds",
+          "weight": 2,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 1,
+                "max": 3
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "enchanted:snowbell_seeds",
+          "weight": 2,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 1,
+                "max": 3
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "enchanted:water_artichoke_seeds",
+          "weight": 2,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 1,
+                "max": 3
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "enchanted:garlic",
+          "weight": 3,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 1,
+                "max": 3
+              }
+            }
+          ]
+        }
+      ]
     }
   ]
 }

@@ -1,0 +1,8 @@
+{
+  "target": "natures_spirit:gray_polypore_block",
+  "rules": [
+    {
+      "mana": 24.0
+    }
+  ]
+}

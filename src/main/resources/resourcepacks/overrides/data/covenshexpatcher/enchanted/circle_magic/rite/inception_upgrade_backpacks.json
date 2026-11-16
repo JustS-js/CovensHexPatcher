@@ -1,0 +1,37 @@
+{
+  "items": [
+    {
+      "id": "sophisticatedbackpacks:upgrade_base",
+      "count": 1
+    },
+    {
+      "id": "minecraft:nether_star",
+      "count": 1
+    },
+    {
+      "id": "minecraft:ender_eye",
+      "count": 1
+    },
+    {
+      "id": "minecraft:diamond",
+      "count": 1
+    },
+    {
+      "id": "enchanted:spirit_of_otherwhere",
+      "count": 1
+    }
+  ],
+  "shapes": {
+    "enchanted:medium_circle": "enchanted:otherwhere_chalk"
+  },
+  "power": 5000,
+  "factory": {
+    "type": "enchanted:create_item",
+    "items": [
+      {
+        "id": "sophisticatedbackpacks:inception_upgrade",
+        "count": 1
+      }
+    ]
+  }
+}

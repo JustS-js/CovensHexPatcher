@@ -1,0 +1,7 @@
+{
+  "essences": {
+    "elixirum:nausea": 10,
+    "elixirum:poison": 6
+  },
+  "target": "enchanted:foul_fume"
+}

@@ -1,0 +1,8 @@
+{
+  "target": "natures_spirit:scorched_grass",
+  "rules": [
+    {
+      "mana": 2.0
+    }
+  ]
+}

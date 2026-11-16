@@ -1,0 +1,8 @@
+{
+  "target": "natures_spirit:shiitake_mushroom",
+  "rules": [
+    {
+      "mana": 8.0
+    }
+  ]
+}

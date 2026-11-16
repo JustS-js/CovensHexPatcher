@@ -1,0 +1,33 @@
+{
+  "items": [
+    {
+      "id": "sophisticatedbackpacks:advanced_pickup_upgrade",
+      "count": 1
+    },
+    {
+      "id": "enchanted:ender_dew",
+      "count": 2
+    },
+    {
+      "id": "minecraft:lapis_lazuli",
+      "count": 2
+    },
+    {
+      "id": "enchanted:attuned_stone",
+      "count": 1
+    }
+  ],
+  "shapes": {
+    "enchanted:small_circle": "enchanted:ritual_chalk"
+  },
+  "power": 2000,
+  "factory": {
+    "type": "enchanted:create_item",
+    "items": [
+      {
+        "id": "sophisticatedbackpacks:advanced_magnet_upgrade",
+        "count": 1
+      }
+    ]
+  }
+}

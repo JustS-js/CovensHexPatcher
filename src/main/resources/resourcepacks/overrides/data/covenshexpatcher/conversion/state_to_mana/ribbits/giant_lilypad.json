@@ -1,0 +1,8 @@
+{
+  "target": "ribbits:giant_lilypad",
+  "rules": [
+    {
+      "mana": 6.0
+    }
+  ]
+}

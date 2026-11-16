@@ -1,0 +1,8 @@
+{
+  "target": "cinderscapes:twilight_fescues",
+  "rules": [
+    {
+      "mana": 2.0
+    }
+  ]
+}

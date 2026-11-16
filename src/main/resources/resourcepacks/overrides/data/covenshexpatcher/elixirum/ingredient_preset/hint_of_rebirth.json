@@ -1,0 +1,7 @@
+{
+  "essences": {
+    "elixirum:instant_health": 14,
+    "elixirum:absorption": 8
+  },
+  "target": "enchanted:hint_of_rebirth"
+}

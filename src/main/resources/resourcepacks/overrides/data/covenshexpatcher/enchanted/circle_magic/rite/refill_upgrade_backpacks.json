@@ -1,0 +1,33 @@
+{
+  "items": [
+    {
+      "id": "sophisticatedbackpacks:upgrade_base",
+      "count": 1
+    },
+    {
+      "id": "minecraft:chest",
+      "count": 1
+    },
+    {
+      "id": "enchanted:ender_dew",
+      "count": 1
+    },
+    {
+      "id": "enchanted:whiff_of_magic",
+      "count": 1
+    }
+  ],
+  "shapes": {
+    "enchanted:small_circle": "enchanted:ritual_chalk"
+  },
+  "power": 1000,
+  "factory": {
+    "type": "enchanted:create_item",
+    "items": [
+      {
+        "id": "sophisticatedbackpacks:refill_upgrade",
+        "count": 1
+      }
+    ]
+  }
+}

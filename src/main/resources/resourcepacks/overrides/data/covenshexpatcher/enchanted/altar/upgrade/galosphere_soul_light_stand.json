@@ -1,0 +1,7 @@
+{
+  "type": "enchanted:torch",
+  "block": "galosphere:soul_light_stand",
+  "power": 0.0,
+  "recharge": 1.0,
+  "priority": 1
+}

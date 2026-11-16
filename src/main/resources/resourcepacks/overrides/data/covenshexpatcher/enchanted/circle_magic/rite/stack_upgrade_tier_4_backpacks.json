@@ -1,0 +1,29 @@
+{
+  "items": [
+    {
+      "id": "sophisticatedbackpacks:stack_upgrade_tier_3",
+      "count": 1
+    },
+    {
+      "id": "minecraft:netherite_block",
+      "count": 8
+    },
+    {
+      "id": "enchanted:spirit_of_otherwhere",
+      "count": 1
+    }
+  ],
+  "shapes": {
+    "enchanted:medium_circle": "enchanted:otherwhere_chalk"
+  },
+  "power": 5000,
+  "factory": {
+    "type": "enchanted:create_item",
+    "items": [
+      {
+        "id": "sophisticatedbackpacks:stack_upgrade_tier_4",
+        "count": 1
+      }
+    ]
+  }
+}

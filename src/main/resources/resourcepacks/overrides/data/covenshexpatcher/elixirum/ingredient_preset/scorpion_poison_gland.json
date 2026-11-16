@@ -1,0 +1,7 @@
+{
+  "essences": {
+    "covenshexpatcher:antivenom": 14,
+    "elixirum:poison": 6
+  },
+  "target": "naturalist:scorpion_poison_gland"
+}

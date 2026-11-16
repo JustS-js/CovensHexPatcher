@@ -34,6 +34,7 @@
     "enchanted.KettleBlockEntityAccessor",
     "enchanted.KettleBlockEntityMixin",
     "enchanted.KettleInvWrapperMixin",
+    "enchanted.KettleRecipeMixin",
     "enchanted.MutagenSavedDataMixin",
     "enchanted.PoppetEventsMixin",
     "enchanted.PoppetHelperMixin",

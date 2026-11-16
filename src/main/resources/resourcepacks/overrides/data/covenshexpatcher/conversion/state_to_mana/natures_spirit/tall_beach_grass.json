@@ -1,0 +1,8 @@
+{
+  "target": "natures_spirit:tall_beach_grass",
+  "rules": [
+    {
+      "mana": 2.0
+    }
+  ]
+}

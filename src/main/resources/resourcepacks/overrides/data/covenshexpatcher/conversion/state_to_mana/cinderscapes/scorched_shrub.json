@@ -1,0 +1,8 @@
+{
+  "target": "cinderscapes:scorched_shrub",
+  "rules": [
+    {
+      "mana": 2.0
+    }
+  ]
+}

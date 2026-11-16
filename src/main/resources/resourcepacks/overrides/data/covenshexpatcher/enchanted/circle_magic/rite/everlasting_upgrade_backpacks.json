@@ -1,0 +1,33 @@
+{
+  "items": [
+    {
+      "id": "sophisticatedbackpacks:upgrade_base",
+      "count": 1
+    },
+    {
+      "id": "minecraft:nether_star",
+      "count": 1
+    },
+    {
+      "id": "minecraft:end_crystal",
+      "count": 1
+    },
+    {
+      "id": "enchanted:soul_of_the_world",
+      "count": 1
+    }
+  ],
+  "shapes": {
+    "enchanted:medium_circle": "enchanted:ritual_chalk"
+  },
+  "power": 5000,
+  "factory": {
+    "type": "enchanted:create_item",
+    "items": [
+      {
+        "id": "sophisticatedbackpacks:everlasting_upgrade",
+        "count": 1
+      }
+    ]
+  }
+}

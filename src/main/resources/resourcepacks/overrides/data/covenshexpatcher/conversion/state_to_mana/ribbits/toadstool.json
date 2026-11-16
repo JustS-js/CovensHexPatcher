@@ -1,0 +1,8 @@
+{
+  "target": "ribbits:toadstool",
+  "rules": [
+    {
+      "mana": 8.0
+    }
+  ]
+}

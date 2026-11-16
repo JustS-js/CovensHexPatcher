@@ -1,0 +1,8 @@
+{
+  "target": "cinderscapes:tall_photofern",
+  "rules": [
+    {
+      "mana": 6.0
+    }
+  ]
+}

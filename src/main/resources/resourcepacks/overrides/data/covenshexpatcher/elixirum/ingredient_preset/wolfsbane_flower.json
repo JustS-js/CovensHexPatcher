@@ -1,0 +1,7 @@
+{
+  "essences": {
+    "elixirum:weakness": 14,
+    "elixirum:poison": 8
+  },
+  "target": "enchanted:wolfsbane_flower"
+}

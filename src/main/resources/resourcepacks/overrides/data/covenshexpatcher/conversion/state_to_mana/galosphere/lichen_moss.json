@@ -1,0 +1,8 @@
+{
+  "target": "galosphere:lichen_moss",
+  "rules": [
+    {
+      "mana": 8.0
+    }
+  ]
+}

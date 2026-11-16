@@ -1,0 +1,29 @@
+{
+  "items": [
+    {
+      "id": "sophisticatedbackpacks:stack_upgrade_tier_1",
+      "count": 1
+    },
+    {
+      "id": "minecraft:gold_block",
+      "count": 8
+    },
+    {
+      "id": "enchanted:attuned_stone",
+      "count": 1
+    }
+  ],
+  "shapes": {
+    "enchanted:small_circle": "enchanted:ritual_chalk"
+  },
+  "power": 2000,
+  "factory": {
+    "type": "enchanted:create_item",
+    "items": [
+      {
+        "id": "sophisticatedbackpacks:stack_upgrade_tier_2",
+        "count": 1
+      }
+    ]
+  }
+}

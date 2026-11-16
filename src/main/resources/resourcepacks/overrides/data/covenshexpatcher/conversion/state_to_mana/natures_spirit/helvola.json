@@ -1,0 +1,35 @@
+{
+  "target": "natures_spirit:helvola",
+  "rules": [
+    {
+      "mana": 0.0,
+      "properties": {
+        "water_flower_amount": "0"
+      }
+    },
+    {
+      "mana": 1.0,
+      "properties": {
+        "water_flower_amount": "1"
+      }
+    },
+    {
+      "mana": 2.0,
+      "properties": {
+        "water_flower_amount": "2"
+      }
+    },
+    {
+      "mana": 3.0,
+      "properties": {
+        "water_flower_amount": "3"
+      }
+    },
+    {
+      "mana": 4.0,
+      "properties": {
+        "water_flower_amount": "4"
+      }
+    }
+  ]
+}

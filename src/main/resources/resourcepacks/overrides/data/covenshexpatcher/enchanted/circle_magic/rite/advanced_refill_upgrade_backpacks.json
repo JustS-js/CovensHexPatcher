@@ -1,0 +1,33 @@
+{
+  "items": [
+    {
+      "id": "sophisticatedbackpacks:refill_upgrade",
+      "count": 1
+    },
+    {
+      "id": "minecraft:diamond",
+      "count": 1
+    },
+    {
+      "id": "enchanted:ender_dew",
+      "count": 1
+    },
+    {
+      "id": "enchanted:attuned_stone_charged",
+      "count": 1
+    }
+  ],
+  "shapes": {
+    "enchanted:small_circle": "enchanted:ritual_chalk"
+  },
+  "power": 2000,
+  "factory": {
+    "type": "enchanted:create_item",
+    "items": [
+      {
+        "id": "sophisticatedbackpacks:advanced_refill_upgrade",
+        "count": 1
+      }
+    ]
+  }
+}

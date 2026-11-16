@@ -1,0 +1,8 @@
+{
+  "target": "enchanted:glint_weed",
+  "rules": [
+    {
+      "mana": 24.0
+    }
+  ]
+}

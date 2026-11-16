@@ -1,0 +1,8 @@
+{
+  "target": "cinderscapes:umbral_fungus",
+  "rules": [
+    {
+      "mana": 8.0
+    }
+  ]
+}

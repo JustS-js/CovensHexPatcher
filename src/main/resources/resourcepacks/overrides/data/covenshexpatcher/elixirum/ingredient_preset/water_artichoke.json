@@ -1,0 +1,7 @@
+{
+  "essences": {
+    "elixirum:water_breathing": 12,
+    "covenshexpatcher:drown_resistance": 12
+  },
+  "target": "enchanted:water_artichoke"
+}

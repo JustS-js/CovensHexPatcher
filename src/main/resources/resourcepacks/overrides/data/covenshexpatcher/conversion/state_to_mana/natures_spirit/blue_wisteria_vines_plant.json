@@ -1,0 +1,8 @@
+{
+  "target": "natures_spirit:blue_wisteria_vines_plant",
+  "rules": [
+    {
+      "mana": 4.0
+    }
+  ]
+}

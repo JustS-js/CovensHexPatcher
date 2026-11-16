@@ -1,0 +1,7 @@
+{
+  "essences": {
+    "elixirum:poison": 14,
+    "elixirum:invisibility": 10
+  },
+  "target": "enchanted:belladonna_flower"
+}

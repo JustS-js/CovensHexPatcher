@@ -1,0 +1,7 @@
+{
+  "essences": {
+    "elixirum:health_boost": 14,
+    "elixirum:water_breathing": 6
+  },
+  "target": "enchanted:tear_of_the_goddess"
+}

@@ -1,0 +1,8 @@
+{
+  "target": "natures_spirit:lotus_flower",
+  "rules": [
+    {
+      "mana": 4.0
+    }
+  ]
+}

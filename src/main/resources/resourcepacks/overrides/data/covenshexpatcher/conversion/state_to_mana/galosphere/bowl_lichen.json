@@ -1,0 +1,8 @@
+{
+  "target": "galosphere:bowl_lichen",
+  "rules": [
+    {
+      "mana": 8.0
+    }
+  ]
+}

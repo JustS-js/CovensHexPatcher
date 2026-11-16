@@ -1,0 +1,7 @@
+{
+  "essences": {
+    "elixirum:regeneration": 10,
+    "elixirum:resistance": 10
+  },
+  "target": "enchanted:garlic"
+}

@@ -1,0 +1,8 @@
+{
+  "target": "farmersdelight:wild_rice",
+  "rules": [
+    {
+      "mana": 4.0
+    }
+  ]
+}

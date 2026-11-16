@@ -1,0 +1,8 @@
+{
+  "target": "galosphere:lichen_cordyceps_plant",
+  "rules": [
+    {
+      "mana": 4.0
+    }
+  ]
+}

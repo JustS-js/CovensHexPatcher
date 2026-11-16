@@ -1,0 +1,8 @@
+{
+  "target": "natures_spirit:desert_turnip_root_block",
+  "rules": [
+    {
+      "mana": 24.0
+    }
+  ]
+}

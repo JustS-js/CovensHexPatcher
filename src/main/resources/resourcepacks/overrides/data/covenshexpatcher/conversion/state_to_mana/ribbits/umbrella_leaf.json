@@ -1,0 +1,8 @@
+{
+  "target": "ribbits:umbrella_leaf",
+  "rules": [
+    {
+      "mana": 6.0
+    }
+  ]
+}

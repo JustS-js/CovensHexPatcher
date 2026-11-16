@@ -1,0 +1,8 @@
+{
+  "target": "natures_spirit:green_bearberries",
+  "rules": [
+    {
+      "mana": 4.0
+    }
+  ]
+}

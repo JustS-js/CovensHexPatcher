@@ -1,0 +1,8 @@
+{
+  "target": "galosphere:lichen_shelf",
+  "rules": [
+    {
+      "mana": 4.0
+    }
+  ]
+}

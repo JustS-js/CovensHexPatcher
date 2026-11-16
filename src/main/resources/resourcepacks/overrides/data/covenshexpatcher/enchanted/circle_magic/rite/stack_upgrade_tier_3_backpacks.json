@@ -1,0 +1,33 @@
+{
+  "items": [
+    {
+      "id": "sophisticatedbackpacks:stack_upgrade_tier_2",
+      "count": 1
+    },
+    {
+      "id": "minecraft:diamond_block",
+      "count": 8
+    },
+    {
+      "id": "enchanted:attuned_stone_charged",
+      "count": 1
+    },
+    {
+      "id": "enchanted:diamond_vapour",
+      "count": 1
+    }
+  ],
+  "shapes": {
+    "enchanted:medium_circle": "enchanted:ritual_chalk"
+  },
+  "power": 3000,
+  "factory": {
+    "type": "enchanted:create_item",
+    "items": [
+      {
+        "id": "sophisticatedbackpacks:stack_upgrade_tier_3",
+        "count": 1
+      }
+    ]
+  }
+}

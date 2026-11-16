@@ -1,0 +1,33 @@
+{
+  "items": [
+    {
+      "id": "sophisticatedstorage:stack_upgrade_tier_2",
+      "count": 1
+    },
+    {
+      "id": "minecraft:gold_block",
+      "count": 2
+    },
+    {
+      "id": "minecraft:gold_ingot",
+      "count": 6
+    },
+    {
+      "id": "enchanted:attuned_stone",
+      "count": 1
+    }
+  ],
+  "shapes": {
+    "enchanted:small_circle": "enchanted:ritual_chalk"
+  },
+  "power": 2000,
+  "factory": {
+    "type": "enchanted:create_item",
+    "items": [
+      {
+        "id": "sophisticatedstorage:stack_upgrade_tier_3",
+        "count": 1
+      }
+    ]
+  }
+}

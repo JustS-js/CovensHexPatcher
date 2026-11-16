@@ -1,0 +1,8 @@
+{
+  "target": "enchanted:spanish_moss",
+  "rules": [
+    {
+      "mana": 2.0
+    }
+  ]
+}

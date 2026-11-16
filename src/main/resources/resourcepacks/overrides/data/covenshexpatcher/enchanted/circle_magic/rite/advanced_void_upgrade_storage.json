@@ -1,0 +1,33 @@
+{
+  "items": [
+    {
+      "id": "sophisticatedstorage:void_upgrade",
+      "count": 1
+    },
+    {
+      "id": "minecraft:diamond",
+      "count": 1
+    },
+    {
+      "id": "enchanted:attuned_stone_charged",
+      "count": 1
+    },
+    {
+      "id": "enchanted:reek_of_misfortune",
+      "count": 1
+    }
+  ],
+  "shapes": {
+    "enchanted:small_circle": "enchanted:otherwhere_chalk"
+  },
+  "power": 2000,
+  "factory": {
+    "type": "enchanted:create_item",
+    "items": [
+      {
+        "id": "sophisticatedstorage:advanced_void_upgrade",
+        "count": 1
+      }
+    ]
+  }
+}

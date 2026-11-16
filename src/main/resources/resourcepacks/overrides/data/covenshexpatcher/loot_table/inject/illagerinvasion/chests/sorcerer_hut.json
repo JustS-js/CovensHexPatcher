@@ -24,6 +24,35 @@
           "weight": 51
         }
       ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "scriptor:scrap_tier1",
+          "weight": 6
+        },
+        {
+          "type": "minecraft:item",
+          "name": "scriptor:scrap_tier2",
+          "weight": 3
+        },
+        {
+          "type": "minecraft:item",
+          "name": "scriptor:tome_tier1",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:item",
+          "name": "scriptor:note_tier1",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:empty",
+          "weight": 12
+        }
+      ]
     }
   ]
 }
