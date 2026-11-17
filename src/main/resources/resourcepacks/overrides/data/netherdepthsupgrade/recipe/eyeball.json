@@ -1,0 +1,30 @@
+{
+  "type": "farmersdelight:cutting",
+  "ingredients": [
+    {
+      "item": "netherdepthsupgrade:eyeball_fish"
+    }
+  ],
+  "result": [
+    {
+      "item": {
+        "count": 1,
+        "id": "netherdepthsupgrade:eyeball"
+      }
+    }
+  ],
+  "sound": {
+    "sound_id": "minecraft:entity.sheep.shear"
+  },
+  "tool": {
+    "fabric:type": "fabric:any",
+    "ingredients": [
+      {
+        "item": "minecraft:shears"
+      },
+      {
+        "tag": "c:tools/shear"
+      }
+    ]
+  }
+}

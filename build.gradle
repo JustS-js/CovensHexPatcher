@@ -70,6 +70,8 @@ dependencies {
 	modCompileOnly "maven.modrinth:bGZucUcH:${project.artistry_version}"
 	modCompileOnly "maven.modrinth:illager-invasion:${project.illager_invasion_version}"
 	modCompileOnly "maven.modrinth:eternal-nether:${project.eternal_nether_version}"
+	modCompileOnly "maven.modrinth:nether-depths-upgrade:${project.ndu_version}"
+	modCompileOnly "maven.modrinth:geckolib:${project.geckolib_version}"
 	compileOnly "io.vavr:vavr:${project.vavr_version}"
 	compileOnly "io.wispforest:endec:${project.endec_version}"
 }

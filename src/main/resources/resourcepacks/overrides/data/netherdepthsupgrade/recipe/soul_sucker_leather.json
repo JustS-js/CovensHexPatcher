@@ -1,0 +1,30 @@
+{
+  "type": "farmersdelight:cutting",
+  "ingredients": [
+    {
+      "item": "netherdepthsupgrade:soulsucker"
+    }
+  ],
+  "result": [
+    {
+      "item": {
+        "count": 3,
+        "id": "netherdepthsupgrade:soul_sucker_leather"
+      }
+    }
+  ],
+  "sound": {
+    "sound_id": "minecraft:entity.sheep.shear"
+  },
+  "tool": {
+    "fabric:type": "fabric:any",
+    "ingredients": [
+      {
+        "item": "minecraft:shears"
+      },
+      {
+        "tag": "c:tools/shear"
+      }
+    ]
+  }
+}

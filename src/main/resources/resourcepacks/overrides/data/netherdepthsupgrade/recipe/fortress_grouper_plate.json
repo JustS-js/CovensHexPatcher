@@ -1,0 +1,30 @@
+{
+  "type": "farmersdelight:cutting",
+  "ingredients": [
+    {
+      "item": "netherdepthsupgrade:fortress_grouper"
+    }
+  ],
+  "result": [
+    {
+      "item": {
+        "count": 4,
+        "id": "netherdepthsupgrade:fortress_grouper_plate"
+      }
+    }
+  ],
+  "sound": {
+    "sound_id": "minecraft:entity.sheep.shear"
+  },
+  "tool": {
+    "fabric:type": "fabric:any",
+    "ingredients": [
+      {
+        "item": "minecraft:shears"
+      },
+      {
+        "tag": "c:tools/shear"
+      }
+    ]
+  }
+}
