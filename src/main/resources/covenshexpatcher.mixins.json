@@ -58,6 +58,7 @@
     "losttrinkets.ThaGhostTrinketMixin",
     "lootr.LootrNetworkingInitMixin",
     "mathtricks.QuaternionFragmentMixin",
+    "minecraft.PackRepositoryMixin",
     "naturalist.KnapsackItemMixin",
     "ndu.FishingHookOpenWaterMixin",
     "ndu.LavaFishingBobberAccessor",
