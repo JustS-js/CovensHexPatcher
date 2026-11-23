@@ -1,6 +1,7 @@
 package fun.justs;
 
 import fun.justs.artistry.ArtistryGuard;
+import fun.justs.heracles.HeraclesAdvancementProgress;
 import fun.justs.trickster.TricksterGuard;
 import net.fabricmc.api.ModInitializer;
 
@@ -27,6 +28,9 @@ public class CovensHexPatcher implements ModInitializer {
 		LootInjections.register();
 		TricksterGuard.register();
 		ArtistryGuard.register();
+		if (FabricLoader.getInstance().isModLoaded("heracles")) {
+			HeraclesAdvancementProgress.register();
+		}
 		LOGGER.info("Coven's Hex patched and ready!");
 	}
 }

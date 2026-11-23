@@ -6,6 +6,10 @@
     "losttrinkets.ThaGhostRendererPatchMixin",
     "unfocused.LocalizedMarkdownReaderMixin",
     "elixirum.RecipeDisplayMixin",
+    "heracles.HeraclesClientTextMixin",
+    "heracles.HeraclesStringLabelMixin",
+    "heracles.HeraclesTutorialTextMixin",
+    "heracles.HermesTextMixin",
     "surveyor.ClientSummaryMixin"
   ],
   "injectors": {
