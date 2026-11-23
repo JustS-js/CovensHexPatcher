@@ -3,6 +3,7 @@
   "package": "fun.justs.client.mixin",
   "compatibilityLevel": "JAVA_21",
   "client": [
+    "heracles.HeraclesQuestMapCenterMixin",
     "losttrinkets.ThaGhostRendererPatchMixin",
     "unfocused.LocalizedMarkdownReaderMixin",
     "elixirum.RecipeDisplayMixin",
