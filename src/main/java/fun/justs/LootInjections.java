@@ -52,8 +52,16 @@ public final class LootInjections {
 			files.filter(p -> p.toString().endsWith(".json")).forEach(p -> {
 				String rel = root.relativize(p).toString().replace('\\', '/');
 				int slash = rel.indexOf('/');
-				targets.add(ResourceLocation.fromNamespaceAndPath(rel.substring(0, slash),
-						rel.substring(slash + 1, rel.length() - ".json".length())));
+				ResourceLocation resource = ResourceLocation.fromNamespaceAndPath(CovensHexPatcher.MOD_ID,
+						"loot_table/inject/" + rel);
+				try {
+					if (PatchDataDependencies.allows(resource, Files.readString(p))) {
+						targets.add(ResourceLocation.fromNamespaceAndPath(rel.substring(0, slash),
+								rel.substring(slash + 1, rel.length() - ".json".length())));
+					}
+				} catch (IOException error) {
+					CovensHexPatcher.LOGGER.error("Can't read loot injection {}", rel, error);
+				}
 			});
 		} catch (IOException e) {
 			CovensHexPatcher.LOGGER.error("Can't read loot injections", e);

@@ -7,7 +7,6 @@ import dev.enjarai.trickster.spell.exception.blunder.CannotEditBlockBlunder;
 import dev.enjarai.trickster.spell.exception.blunder.NotLoadedBlunder;
 import dev.enjarai.trickster.spell.fragment.ListFragment;
 import dev.enjarai.trickster.spell.fragment.MapFragment;
-import dev.enjarai.trickster.spell.fragment.StringFragment;
 import net.fabricmc.fabric.api.networking.v1.ServerPlayConnectionEvents;
 import net.fabricmc.loader.api.FabricLoader;
 import net.minecraft.core.BlockPos;
@@ -31,7 +30,6 @@ public final class TricksterGuard {
 
     public static final int MAX_DEPTH = 128;
     public static final int MAX_UNPACKED_BYTES = 2 << 20;
-    public static final int MAX_STRING = 16000;
     public static final int MAX_SCROLL_NAME = 64;
     public static final int MAX_SUBSCRIPTIONS_PER_PACKET = 128;
     public static final int MAX_SUBSCRIPTIONS_PER_PLAYER = 256;
@@ -91,7 +89,6 @@ public final class TricksterGuard {
         while (!stack.isEmpty()) {
             Fragment f = stack.pop();
             if (f == null || f.type() == null) return "fragment of unknown type";
-            if (f instanceof StringFragment s && s.value().length() > MAX_STRING) return "string longer than " + MAX_STRING;
             if (f instanceof ListFragment list) list.fragments().forEach(stack::push);
             else if (f instanceof MapFragment map) for (var t : map.map()) { stack.push(t._1()); stack.push(t._2()); }
             else if (f instanceof SpellPart part) { stack.push(part.getGlyph()); part.getSubParts().forEach(stack::push); }

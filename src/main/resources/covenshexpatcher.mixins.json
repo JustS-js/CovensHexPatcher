@@ -136,7 +136,6 @@
     "trickster.TrickHatItemMixin",
     "trickster.TrickMixin",
     "trickster.VariantTypeMixin",
-    "trickster.WrittenScrollItemMixin",
     "yagm.FallingGraveEntityMixin",
     "yagm.GraveDeathServiceMixin",
     "yagm.GravePlacementServiceMixin",
@@ -145,12 +144,31 @@
     "yagm.GraveStoneBlockMixin",
     "yagm.InventoryUtilsMixin",
     "yagm.RestoreKeyInvoker",
-    "yagm.YAGMCommandsMixin"
+    "yagm.YAGMCommandsMixin",
+    "minecraft.PackMixin",
+    "naturalistperf.EntityBoundsMixin",
+    "naturalistperf.LevelPartsMixin",
+    "ndu.LavaFishingTrebleHooksMixin",
+    "partytrick.CrackedQuartzKnotCompatMixin",
+    "scriptorbalance.PotionActionBalance",
+    "scriptorbalance.SpellBalance",
+    "scriptorborder.SwapActionMixin",
+    "scriptorledger.EntityMixin",
+    "scriptorledger.LedgerApiMixin",
+    "scriptorledger.LevelMixin",
+    "scriptorledger.ServerLevelMixin",
+    "scriptorledger.SpellMixin",
+    "scriptorledger.TargetableMixin",
+    "scriptorledger.TraceNetworkMixin",
+    "yagmpos.CommandsMixin",
+    "yagmpos.FallingGraveAccessor",
+    "yagmpos.GravesAccessor"
   ],
   "injectors": {
     "defaultRequire": 1
   },
   "overwrites": {
     "requireAnnotations": true
-  }
+  },
+  "plugin": "fun.justs.PatcherMixinPlugin"
 }

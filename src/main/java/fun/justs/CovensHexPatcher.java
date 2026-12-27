@@ -2,6 +2,7 @@ package fun.justs;
 
 import fun.justs.artistry.ArtistryGuard;
 import fun.justs.heracles.HeraclesAdvancementProgress;
+import fun.justs.scriptorledger.ScriptorLedger;
 import fun.justs.trickster.TricksterGuard;
 import net.fabricmc.api.ModInitializer;
 
@@ -25,10 +26,12 @@ public class CovensHexPatcher implements ModInitializer {
 						ResourceLocation.fromNamespaceAndPath(MOD_ID, "overrides"), mod,
 						Component.translatable("pack.covenshexpatcher.overrides"),
 						ResourcePackActivationType.ALWAYS_ENABLED));
-		LootInjections.register();
-		TricksterGuard.register();
-		ArtistryGuard.register();
-		if (FabricLoader.getInstance().isModLoaded("heracles")) {
+		FabricLoader loader = FabricLoader.getInstance();
+		if (loader.isModLoaded("losttrinkets")) LootInjections.register();
+		if (loader.isModLoaded("trickster")) TricksterGuard.register();
+		if (loader.isModLoaded("artistry")) ArtistryGuard.register();
+		if (loader.isModLoaded("scriptor") && loader.isModLoaded("ledger")) ScriptorLedger.register();
+		if (loader.isModLoaded("heracles")) {
 			HeraclesAdvancementProgress.register();
 		}
 		LOGGER.info("Coven's Hex patched and ready!");

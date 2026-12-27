@@ -15,7 +15,7 @@
 	"environment": "*",
 	"entrypoints": {
 		"main": [
-          "fun.justs.CovensHexPatcher"
+			"fun.justs.CovensHexPatcher"
 		],
 		"client": [
 			"fun.justs.client.CovensHexPatcherClient"
@@ -32,18 +32,6 @@
 		"fabricloader": ">=0.20.1",
 		"minecraft": "~1.21.1",
 		"java": ">=21",
-		"fabric-api": "*",
-		"enchanted": ">=4.2.7",
-		"historystages": "*",
-		"scriptor": ">=2.0.14-1.21.1",
-		"unfocused": "*",
-		"trickster": ">=2.0.0-beta.57",
-		"partytrick": "*",
-		"trickster-math-tricks": "*",
-		"sophisticatedcore": "*",
-		"sophisticatedbackpacks": "*",
-		"sophisticatedstorage": "*",
-		"elixirum": ">=0.2.2",
-		"potionsauce": "*"
+		"fabric-api": "*"
 	}
 }

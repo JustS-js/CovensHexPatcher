@@ -1,5 +1,6 @@
 package fun.justs.sophisticated;
 
+import net.fabricmc.loader.api.FabricLoader;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.HolderLookup;
 import net.minecraft.server.level.ServerPlayer;
@@ -56,6 +57,7 @@ public final class SophGuard {
         }
         if (menuHasUuid(player.containerMenu, uuid)) return true;
         // backpacks worn in Accessories/Trinkets slots
+        if (!FabricLoader.getInstance().isModLoaded("sophisticatedbackpacks")) return false;
         AtomicBoolean found = new AtomicBoolean(false);
         PlayerInventoryProvider.get().runOnBackpacks(player, (backpack, inventoryName, identifier, slot) -> {
             if (hasUuid(backpack, uuid)) found.set(true);

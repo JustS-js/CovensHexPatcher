@@ -2,7 +2,6 @@
 
 ## What is Patched?
 
-Check latest release for more info
 
 ## License
 
