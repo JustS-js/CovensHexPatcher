@@ -23,6 +23,8 @@
     "enchantingoverhauled.EnchantmentMenuMixin",
     "enchanted.AltarBlockEntityAccessor",
     "enchanted.AltarBlockMixin",
+    "enchanted.BroomstickItemMixin",
+    "enchanted.BroomstickMixin",
     "enchanted.BedTaglockSavedDataMixin",
     "enchanted.ContainerBlockEntityBaseMixin",
     "enchanted.CropBlockAgeFiveMixin",
