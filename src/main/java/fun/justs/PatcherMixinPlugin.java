@@ -1,6 +1,7 @@
 package fun.justs;
 
 import fun.justs.naturalistperf.NaturalistSelector;
+import fun.justs.lunatrick.KeyboardGestureSelector;
 import net.fabricmc.loader.api.FabricLoader;
 import org.objectweb.asm.tree.ClassNode;
 import org.spongepowered.asm.mixin.extensibility.IMixinConfigPlugin;
@@ -30,6 +31,7 @@ public final class PatcherMixinPlugin implements IMixinConfigPlugin {
         Map.entry("historystages", "historystages"),
         Map.entry("illagerinvasion", "illagerinvasion"),
         Map.entry("lootr", "lootr"),
+        Map.entry("lunatrick", "lunatrick"),
         Map.entry("losttrinkets", "losttrinkets"),
         Map.entry("mathtricks", "trickster-math-tricks"),
         Map.entry("naturalist", "naturalist"),
@@ -72,6 +74,9 @@ public final class PatcherMixinPlugin implements IMixinConfigPlugin {
     public void onLoad(String mixinPackage) {
         if (mixinPackage.equals("fun.justs.mixin") && LOADER.isModLoaded("naturalist")) {
             TargetSelector.register(NaturalistSelector.class, "naturalistperf");
+        }
+        if (mixinPackage.equals("fun.justs.client.mixin") && LOADER.isModLoaded("lunatrick")) {
+            TargetSelector.register(KeyboardGestureSelector.class, "lunatrick");
         }
     }
 

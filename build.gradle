@@ -47,6 +47,7 @@ dependencies {
 	modCompileOnly "maven.modrinth:trickster:${project.trickster_version}"
 	modCompileOnly "maven.modrinth:owo-lib:${project.owo_version}"
 	modCompileOnly "maven.modrinth:partytrick:${project.partytrick_version}"
+	modCompileOnly "maven.modrinth:lunatrick:${project.lunatrick_version}"
 	modCompileOnly "maven.modrinth:trickster-math-tricks:${project.math_tricks_version}"
 	modCompileOnly "maven.modrinth:ledger:${project.ledger_version}"
 	modCompileOnly "maven.modrinth:accessories:${project.accessories_version}"

@@ -11,7 +11,8 @@
     "heracles.HeraclesStringLabelMixin",
     "heracles.HeraclesTutorialTextMixin",
     "heracles.HermesTextMixin",
-    "surveyor.ClientSummaryMixin"
+    "surveyor.ClientSummaryMixin",
+    "lunatrick.KeyboardHandlerMixin"
   ],
   "injectors": {
     "defaultRequire": 1
