@@ -12,7 +12,8 @@
     "heracles.HeraclesTutorialTextMixin",
     "heracles.HermesTextMixin",
     "surveyor.ClientSummaryMixin",
-    "lunatrick.KeyboardHandlerMixin"
+    "lunatrick.KeyboardHandlerMixin",
+    "vanillabackport.LocatorBarRendererMixin"
   ],
   "injectors": {
     "defaultRequire": 1
