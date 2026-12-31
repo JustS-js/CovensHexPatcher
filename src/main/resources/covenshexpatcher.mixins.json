@@ -18,6 +18,7 @@
     "brewin.KegPlaceRecipeMixin",
     "elixirum.BrewingStandHooksMixin",
     "elixirum.ElixirumLiteralMixin",
+    "elixirum.ItemStackHooksMixin",
     "elixirum.ElixirumProfileMixin",
     "elixirum.ServerElixirumProfileMixin",
     "enchantingoverhauled.EnchantmentMenuMixin",

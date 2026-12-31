@@ -1,6 +1,7 @@
 package fun.justs;
 
 import fun.justs.artistry.ArtistryGuard;
+import fun.justs.elixirum.AlchemistEyePendant;
 import fun.justs.heracles.HeraclesAdvancementProgress;
 import fun.justs.scriptorledger.ScriptorLedger;
 import fun.justs.trickster.TricksterGuard;
@@ -28,6 +29,7 @@ public class CovensHexPatcher implements ModInitializer {
 						ResourcePackActivationType.ALWAYS_ENABLED));
 		FabricLoader loader = FabricLoader.getInstance();
 		if (loader.isModLoaded("losttrinkets")) LootInjections.register();
+		if (loader.isModLoaded("elixirum") && loader.isModLoaded("accessories")) AlchemistEyePendant.register();
 		if (loader.isModLoaded("trickster")) TricksterGuard.register();
 		if (loader.isModLoaded("artistry")) ArtistryGuard.register();
 		if (loader.isModLoaded("scriptor") && loader.isModLoaded("ledger")) ScriptorLedger.register();

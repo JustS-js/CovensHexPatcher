@@ -42,11 +42,13 @@ public final class PatcherMixinPlugin implements IMixinConfigPlugin {
         Map.entry("surveyor", "surveyor"),
         Map.entry("trickster", "trickster"),
         Map.entry("unfocused", "unfocused"),
+        Map.entry("vanillabackport", "vanillabackport"),
         Map.entry("yagm", "yagm")
     );
     private static final Map<String, List<String>> EXTRA_MODS = Map.ofEntries(
         Map.entry("enchanted.AltarBlockMixin", List.of("stateobserver")),
         Map.entry("elixirum.BrewingStandHooksMixin", List.of("potionsauce")),
+        Map.entry("elixirum.ItemStackHooksMixin", List.of("accessories")),
         Map.entry("potionsauce.BrewingStandBlockEntityMixin", List.of("elixirum")),
         Map.entry("ndu.LavaFishingBobberMixin", List.of("trickster")),
         Map.entry("ndu.LavaFishingTrebleHooksMixin", List.of("losttrinkets")),
