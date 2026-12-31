@@ -148,6 +148,7 @@
     "yagm.InventoryUtilsMixin",
     "yagm.RestoreKeyInvoker",
     "yagm.YAGMCommandsMixin",
+    "minecraft.EntitySelectorMixin",
     "minecraft.PackMixin",
     "naturalistperf.EntityBoundsMixin",
     "naturalistperf.LevelPartsMixin",
